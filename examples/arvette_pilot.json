@@ -1,0 +1,72 @@
+{
+  "title": "ARVETTE Pilot — How a Watch Can Be Fake and Still Be Real",
+  "channel": "ARVETTE",
+  "format": "listicle",
+  "_note": "DEMO EPISODE (8 segments, ~half runtime). Every claim must be re-verified against its source field before publishing. Scale to 16 segments for a full 13-minute episode — see templates/listicle_16.json.",
+  "segments": [
+    {
+      "id": "01-frankenwatch",
+      "title": "The Frankenwatch",
+      "narration": "The Frankenwatch. In November 2021, a 1957 Omega Speedmaster went under the hammer in Geneva with a top estimate of 120,000 Swiss francs. It sold for more than 3.1 million, and the buyer was Omega itself. Then its watchmakers took the watch apart. A later bezel. A fake bridge inside the movement. One badly engraved number six. Omega later said three former employees had admitted their role, and it filed a criminal complaint. For a museum piece, that should have been the perfect ending. It became something else entirely. The record price was never one watch. It was many watches, stitched together.",
+      "source": "VERIFY: Phillips Geneva result Nov 2021; Omega statement 2023. Re-check all figures before voicing.",
+      "visual": "Hero: vintage Speedmaster dial. Detail crop: engraved number / movement bridge.",
+      "on_screen_text": ""
+    },
+    {
+      "id": "02-superclone",
+      "title": "The Superclone",
+      "narration": "The superclone. Forget the ticking fake from a beach market. A super clone copies the weight, the ceramic bezel, even the movement inside. In 2026, reporters at Wired bought three fake Rolexes online for a combined 1,704 dollars. One five hundred dollar copy was then taken to a London boutique on Old Bond Street to have its bracelet shortened. The staff removed the links, complimented the watch, and handed it back. Nobody raised the alarm. An authenticator later found rough screws under the clasp. Weight, bezel and finishing can all be copied. Time is harder to copy. The fakes still make mistakes. They hide them where you never look.",
+      "source": "VERIFY: Wired test, Aug 2026 as reported in reference transcript. Confirm date/amounts.",
+      "visual": "Boutique interior context shot, then clasp/screw detail crop. Data card: $500.",
+      "on_screen_text": ""
+    },
+    {
+      "id": "03-auction-trick",
+      "title": "The Auction Trick",
+      "narration": "The auction trick. In April 2007, a 1950s platinum Omega sold in Geneva for 351,000 dollars. Omega proudly announced that a Swiss bidder had just paid the highest price ever for one of its watches. Six months later, the Wall Street Journal reported who that bidder was. It was Omega. The sale, called Omega Mania, had been prepared with the auction house. The company said it simply wanted the watches for its museum. There was no fake watch in that room. The trick was in who was doing the bidding. A brand may buy back its own watches. But a record price makes every other watch look more valuable. Auctions are stronger than advertising.",
+      "source": "VERIFY: Wall Street Journal reporting on the 2007 Antiquorum Omega sale.",
+      "visual": "Auction room / gavel context. Data card: $351,000. 2007.",
+      "on_screen_text": ""
+    },
+    {
+      "id": "04-swiss-made",
+      "title": "Swiss Made",
+      "narration": "Swiss made. Two of the most valuable words in watchmaking sit in tiny letters at the bottom of the dial. Many people think they mean every part came from Switzerland. They do not. Under Swiss law, the movement must be Swiss, and the watch must be assembled and inspected there. Since 2017, at least 60 percent of the manufacturing cost must be Swiss. Sixty, not one hundred. The case, dial, hands and bracelet can come from anywhere. Swiss labour counts toward the 60 percent too. The label is identical for every brand. It will not tell you which ones go further.",
+      "source": "VERIFY: Swiss Made ordinance / FHS guidance (60% cost rule since 2017).",
+      "visual": "Extreme crop of dial text 'SWISS MADE'. Data card: 60%.",
+      "on_screen_text": ""
+    },
+    {
+      "id": "05-waiting-list",
+      "title": "The Waiting List",
+      "narration": "The waiting list. You walk into a boutique with the money already in your pocket, and you still cannot buy the watch you want. You can only join a list. Except that it usually is not a list at all. There is no official queue. Each dealer decides who gets the call. In 2021, Yahoo Finance reported that some dealers asked clients to buy a less popular watch first. Rolex answered that the scarcity of its products is not a strategy, and that it cannot make more watches without lowering quality. Nothing makes a watch more desirable than being told no.",
+      "source": "VERIFY: Yahoo Finance 2021 dealer reporting; Rolex public statement wording.",
+      "visual": "Boutique window / empty display context. Slow pull-back.",
+      "on_screen_text": ""
+    },
+    {
+      "id": "06-rented-watch",
+      "title": "The Rented Watch",
+      "narration": "The rented watch. Your watch sits in a drawer, so why not lend it out and earn money every month? That was the offer from Tokmatch in Japan, launched in 2021. For three years, the payments really came. In January 2024, they stopped. The company announced it was closing, and according to Japanese media around 650 owners had handed over roughly 1,700 watches. Most had already been sold to second-hand dealers, and most owners believed their watches were safe. The monthly payments were never the profit. They were the bait. If a stranger earns rent from your watch, ask one question. Who holds the watch while they pay?",
+      "source": "VERIFY: Japanese media reporting on Tokmatch closure, Jan 2024; arrest Dec 2025.",
+      "visual": "Watch in presentation box / drawer context. Data card: 1,700 watches.",
+      "on_screen_text": ""
+    },
+    {
+      "id": "07-fake-sale",
+      "title": "The Fake Sale",
+      "narration": "The fake sale. The tag says 200 dollars, crossed out. Today, only 80. But did anyone ever pay 200? In 2017, a class action accused Fossil of inventing original prices in its outlet stores. Fossil settled in 2019 without admitting wrongdoing, and customers were offered a voucher worth 11 dollars. Similar lawsuits were reported again in 2025. The crossed-out number works because your brain grabs it first. You stop asking what the watch is worth, and start counting what you saved. A discount is only real if the first price was real. If it was printed yesterday, it proves nothing today.",
+      "source": "VERIFY: 2017 Fossil class action + 2019 settlement; 2025 filings.",
+      "visual": "Price tag detail crop. Data card: $200 -> $80.",
+      "on_screen_text": ""
+    },
+    {
+      "id": "08-secret-signature",
+      "title": "The Secret Signature",
+      "narration": "The secret signature. In the 1790s, Abraham-Louis Breguet was the most copied watchmaker in Paris. Other workshops sold fakes with his name on the dial. So in 1795, he invented an answer. With a special machine, he scratched a tiny signature into the dial, visible only when the light fell from the side. Breguet still places a secret signature on most dials today, more than 200 years later. The truth about a watch is rarely in the big letters. It hides in the small detail. Which scam fooled you longest? Tell me in the comments. Subscribe for the next story, and thank you for watching.",
+      "source": "VERIFY: Breguet secret signature (invented 1795) — brand/museum sources.",
+      "visual": "Dial macro with raking side-light. Slow push-in to close.",
+      "on_screen_text": ""
+    }
+  ]
+}

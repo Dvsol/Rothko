@@ -1,0 +1,24 @@
+{
+  "title": "REPLACE: [Number] [Watch Scams/Traps] That Fool Even [Experts/Dealers/Collectors]",
+  "channel": "ARVETTE",
+  "format": "listicle",
+  "_note": "16-segment / 13-minute template reverse-engineered from Watch Simple 04B6IjUhFRA chapter timings (42-56s each). For every segment: (1) say the 1-4 word title as a fragment, (2) cold-open with a dated, priced scene, (3) claim -> evidence -> twist, (4) name a source out loud, (5) end on a <=14-word aphorism, then cut. Replace every narration value with ~100-130 verified words. Run: python3 -m rothko check <file>.",
+  "segments": [
+    {"id": "01", "title": "The First Trap", "narration": "[~110 words: dated scene + price + twist + named source + short closing lesson. You-address the viewer at least once.]", "source": "VERIFY: [publication / court / auction record + date]", "visual": "[hero watch + the one detail that proves it]", "on_screen_text": ""},
+    {"id": "02", "title": "Trap Two", "narration": "[~110 words. Same shape: title fragment, concrete scene, evidence, twist, source, aphorism.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "03", "title": "Trap Three", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "04", "title": "Trap Four", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "05", "title": "A Legal Trick", "narration": "[Segment 5: include the fairness beat — 'not illegal, just...' — like the waiting-list chapter.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "06", "title": "Trap Six", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "07", "title": "Trap Seven", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "08", "title": "Trap Eight", "narration": "[Halfway: this is the last point where a soft pattern-interrupt question is allowed.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "09", "title": "Trap Nine", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "10", "title": "Trap Ten", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "11", "title": "Trap Eleven", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "12", "title": "Trap Twelve", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "13", "title": "Trap Thirteen", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "14", "title": "Trap Fourteen", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "15", "title": "Trap Fifteen", "narration": "[~110 words. Same shape.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""},
+    {"id": "16", "title": "The Secret Detail", "narration": "[Closer segment: oldest/historical proof of the theme + callback line + ONE comment question + soft subscribe + thank you. No new claims after the CTA.]", "source": "VERIFY: ", "visual": "", "on_screen_text": ""}
+  ]
+}

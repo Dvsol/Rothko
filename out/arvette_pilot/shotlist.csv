@@ -1,0 +1,92 @@
+shot,start_tc,end_tc,start_s,duration_s,segment,shot_type,motion,on_screen_text,narration,asset
+001,00:00:00:00,00:00:05:23,0.0,5.92,The Frankenwatch,hero_watch_closeup,push_in,THE FRANKENWATCH,"The Frankenwatch. In November 2021, a 1957 Omega Speedmaster went under the hammer in",assets/shot_001.jpg
+002,00:00:05:23,00:00:09:18,5.92,3.8,The Frankenwatch,data_card,static,,"Geneva with a top estimate of 120,000 Swiss francs.",assets/shot_002.jpg
+003,00:00:09:18,00:00:12:17,9.72,2.96,The Frankenwatch,archive_photo,pull_back,,"It sold for more than 3.1 million,",assets/shot_003.jpg
+004,00:00:12:17,00:00:15:05,12.68,2.54,The Frankenwatch,detail_crop,push_in,,and the buyer was Omega itself.,assets/shot_004.jpg
+005,00:00:15:05,00:00:19:11,15.21,4.23,The Frankenwatch,context_location,pan_right,,Then its watchmakers took the watch apart. A later bezel.,assets/shot_005.jpg
+006,00:00:19:11,00:00:24:02,19.44,4.65,The Frankenwatch,movement_or_document,push_in,,A fake bridge inside the movement. One badly engraved number six.,assets/shot_006.jpg
+007,00:00:24:02,00:00:27:22,24.08,3.8,The Frankenwatch,hero_watch_closeup,push_in,,Omega later said three former employees had admitted their,assets/shot_007.jpg
+008,00:00:27:22,00:00:32:13,27.89,4.65,The Frankenwatch,archive_photo,pull_back,,"role, and it filed a criminal complaint. For a museum piece,",assets/shot_008.jpg
+009,00:00:32:13,00:00:35:12,32.54,2.96,The Frankenwatch,detail_crop,push_in,,that should have been the perfect ending.,assets/shot_009.jpg
+010,00:00:35:12,00:00:40:14,35.49,5.07,The Frankenwatch,context_location,pan_right,,It became something else entirely. The record price was never one watch.,assets/shot_010.jpg
+011,00:00:40:14,00:00:43:02,40.56,2.54,The Frankenwatch,movement_or_document,push_in,,"It was many watches, stitched together.",assets/shot_011.jpg
+012,00:00:43:02,00:00:47:08,43.1,4.23,The Superclone,hero_watch_closeup,push_in,THE SUPERCLONE,The superclone. Forget the ticking fake from a beach market.,assets/shot_012.jpg
+013,00:00:47:08,00:00:51:03,47.32,3.8,The Superclone,archive_photo,pull_back,,"A super clone copies the weight, the ceramic bezel,",assets/shot_013.jpg
+014,00:00:51:03,00:00:53:17,51.13,2.54,The Superclone,detail_crop,push_in,,"even the movement inside. In 2026,",assets/shot_014.jpg
+015,00:00:53:17,00:00:57:12,53.66,3.8,The Superclone,context_location,pan_right,,reporters at Wired bought three fake Rolexes online for,assets/shot_015.jpg
+016,00:00:57:12,00:01:02:24,57.46,5.49,The Superclone,movement_or_document,push_in,,"a combined 1,704 dollars. One five hundred dollar copy was then taken to",assets/shot_016.jpg
+017,00:01:02:24,00:01:06:19,62.96,3.8,The Superclone,hero_watch_closeup,push_in,,a London boutique on Old Bond Street to have,assets/shot_017.jpg
+018,00:01:06:19,00:01:11:10,66.76,4.65,The Superclone,archive_photo,pull_back,,"its bracelet shortened. The staff removed the links, complimented the watch,",assets/shot_018.jpg
+019,00:01:11:10,00:01:14:20,71.41,3.38,The Superclone,detail_crop,push_in,,and handed it back. Nobody raised the alarm.,assets/shot_019.jpg
+020,00:01:14:20,00:01:18:15,74.79,3.8,The Superclone,context_location,pan_right,,An authenticator later found rough screws under the clasp.,assets/shot_020.jpg
+021,00:01:18:15,00:01:21:24,78.59,3.38,The Superclone,movement_or_document,push_in,,"Weight, bezel and finishing can all be copied.",assets/shot_021.jpg
+022,00:01:21:24,00:01:26:05,81.97,4.23,The Superclone,hero_watch_closeup,push_in,,Time is harder to copy. The fakes still make mistakes.,assets/shot_022.jpg
+023,00:01:26:05,00:01:29:04,86.2,2.96,The Superclone,archive_photo,pull_back,,They hide them where you never look.,assets/shot_023.jpg
+024,00:01:29:04,00:01:31:17,89.15,2.54,The Auction Trick,detail_crop,push_in,THE AUCTION TRICK,"The auction trick. In April 2007,",assets/shot_024.jpg
+025,00:01:31:17,00:01:35:23,91.69,4.23,The Auction Trick,data_card,static,,"a 1950s platinum Omega sold in Geneva for 351,000 dollars.",assets/shot_025.jpg
+026,00:01:35:23,00:01:39:18,95.92,3.8,The Auction Trick,context_location,pan_right,,Omega proudly announced that a Swiss bidder had just,assets/shot_026.jpg
+027,00:01:39:18,00:01:43:24,99.72,4.23,The Auction Trick,movement_or_document,push_in,,paid the highest price ever for one of its watches.,assets/shot_027.jpg
+028,00:01:43:24,00:01:49:00,103.94,5.07,The Auction Trick,hero_watch_closeup,push_in,,"Six months later, the Wall Street Journal reported who that bidder was.",assets/shot_028.jpg
+029,00:01:49:00,00:01:52:10,109.01,3.38,The Auction Trick,archive_photo,pull_back,,"It was Omega. The sale, called Omega Mania,",assets/shot_029.jpg
+030,00:01:52:10,00:01:55:09,112.39,2.96,The Auction Trick,detail_crop,push_in,,had been prepared with the auction house.,assets/shot_030.jpg
+031,00:01:55:09,00:02:00:00,115.35,4.65,The Auction Trick,context_location,pan_right,,The company said it simply wanted the watches for its museum.,assets/shot_031.jpg
+032,00:02:00:00,00:02:03:10,120.0,3.38,The Auction Trick,movement_or_document,push_in,,There was no fake watch in that room.,assets/shot_032.jpg
+033,00:02:03:10,00:02:07:05,123.38,3.8,The Auction Trick,hero_watch_closeup,push_in,,The trick was in who was doing the bidding.,assets/shot_033.jpg
+034,00:02:07:05,00:02:10:14,127.18,3.38,The Auction Trick,archive_photo,pull_back,,A brand may buy back its own watches.,assets/shot_034.jpg
+035,00:02:10:14,00:02:15:05,130.56,4.65,The Auction Trick,detail_crop,push_in,,But a record price makes every other watch look more valuable.,assets/shot_035.jpg
+036,00:02:15:05,00:02:17:08,135.21,2.11,The Auction Trick,context_location,pan_right,,Auctions are stronger than advertising.,assets/shot_036.jpg
+037,00:02:17:08,00:02:21:24,137.32,4.65,Swiss Made,movement_or_document,push_in,SWISS MADE,Swiss made. Two of the most valuable words in watchmaking sit,assets/shot_037.jpg
+038,00:02:21:24,00:02:25:19,141.97,3.8,Swiss Made,hero_watch_closeup,push_in,,in tiny letters at the bottom of the dial.,assets/shot_038.jpg
+039,00:02:25:19,00:02:30:00,145.77,4.23,Swiss Made,archive_photo,pull_back,,Many people think they mean every part came from Switzerland.,assets/shot_039.jpg
+040,00:02:30:00,00:02:34:16,150.0,4.65,Swiss Made,detail_crop,push_in,,"They do not. Under Swiss law, the movement must be Swiss,",assets/shot_040.jpg
+041,00:02:34:16,00:02:39:07,154.65,4.65,Swiss Made,context_location,pan_right,,"and the watch must be assembled and inspected there. Since 2017,",assets/shot_041.jpg
+042,00:02:39:07,00:02:43:24,159.3,4.65,Swiss Made,data_card,static,,at least 60 percent of the manufacturing cost must be Swiss.,assets/shot_042.jpg
+043,00:02:43:24,00:02:46:23,163.94,2.96,Swiss Made,movement_or_document,push_in,,"Sixty, not one hundred. The case, dial,",assets/shot_043.jpg
+044,00:02:46:23,00:02:49:21,166.9,2.96,Swiss Made,hero_watch_closeup,push_in,,hands and bracelet can come from anywhere.,assets/shot_044.jpg
+045,00:02:49:21,00:02:53:06,169.86,3.38,Swiss Made,archive_photo,pull_back,,Swiss labour counts toward the 60 percent too.,assets/shot_045.jpg
+046,00:02:53:06,00:02:56:05,173.24,2.96,Swiss Made,detail_crop,push_in,,The label is identical for every brand.,assets/shot_046.jpg
+047,00:02:56:05,00:03:00:00,176.2,3.8,Swiss Made,context_location,pan_right,,It will not tell you which ones go further.,assets/shot_047.jpg
+048,00:03:00:00,00:03:05:02,180.0,5.07,The Waiting List,movement_or_document,push_in,THE WAITING LIST,The waiting list. You walk into a boutique with the money already,assets/shot_048.jpg
+049,00:03:05:02,00:03:10:04,185.07,5.07,The Waiting List,hero_watch_closeup,push_in,,"in your pocket, and you still cannot buy the watch you want.",assets/shot_049.jpg
+050,00:03:10:04,00:03:12:17,190.14,2.54,The Waiting List,archive_photo,pull_back,,You can only join a list.,assets/shot_050.jpg
+051,00:03:12:17,00:03:16:23,192.68,4.23,The Waiting List,detail_crop,push_in,,Except that it usually is not a list at all.,assets/shot_051.jpg
+052,00:03:16:23,00:03:21:24,196.9,5.07,The Waiting List,context_location,pan_right,,There is no official queue. Each dealer decides who gets the call.,assets/shot_052.jpg
+053,00:03:21:24,00:03:26:15,201.97,4.65,The Waiting List,data_card,static,,"In 2021, Yahoo Finance reported that some dealers asked clients to",assets/shot_053.jpg
+054,00:03:26:15,00:03:29:04,206.62,2.54,The Waiting List,movement_or_document,push_in,,buy a less popular watch first.,assets/shot_054.jpg
+055,00:03:29:04,00:03:32:24,209.15,3.8,The Waiting List,hero_watch_closeup,push_in,,Rolex answered that the scarcity of its products is,assets/shot_055.jpg
+056,00:03:32:24,00:03:37:15,212.96,4.65,The Waiting List,archive_photo,pull_back,,quality. Nothing makes a watch more desirable than being told no.,assets/shot_056.jpg
+057,00:03:37:15,00:03:41:21,217.61,4.23,The Waiting List,detail_crop,push_in,,quality. Nothing makes a watch more desirable than being told,assets/shot_057.jpg
+058,00:03:41:21,00:03:45:16,221.83,3.8,The Rented Watch,context_location,pan_right,THE RENTED WATCH,"The rented watch. Your watch sits in a drawer,",assets/shot_058.jpg
+059,00:03:45:16,00:03:50:07,225.63,4.65,The Rented Watch,movement_or_document,push_in,,so why not lend it out and earn money every month?,assets/shot_059.jpg
+060,00:03:50:07,00:03:54:23,230.28,4.65,The Rented Watch,hero_watch_closeup,push_in,,"That was the offer from Tokmatch in Japan, launched in 2021.",assets/shot_060.jpg
+061,00:03:54:23,00:03:57:22,234.93,2.96,The Rented Watch,archive_photo,pull_back,,"For three years, the payments really came.",assets/shot_061.jpg
+062,00:03:57:22,00:04:02:13,237.89,4.65,The Rented Watch,detail_crop,push_in,,"In January 2024, they stopped. The company announced it was closing,",assets/shot_062.jpg
+063,00:04:02:13,00:04:06:08,242.54,3.8,The Rented Watch,data_card,static,,and according to Japanese media around 650 owners had,assets/shot_063.jpg
+064,00:04:06:08,00:04:11:21,246.34,5.49,The Rented Watch,context_location,pan_right,,"handed over roughly 1,700 watches. Most had already been sold to second-hand dealers,",assets/shot_064.jpg
+065,00:04:11:21,00:04:15:05,251.83,3.38,The Rented Watch,movement_or_document,push_in,,and most owners believed their watches were safe.,assets/shot_065.jpg
+066,00:04:15:05,00:04:19:21,255.21,4.65,The Rented Watch,hero_watch_closeup,push_in,,The monthly payments were never the profit. They were the bait.,assets/shot_066.jpg
+067,00:04:19:21,00:04:24:13,259.86,4.65,The Rented Watch,archive_photo,pull_back,,"If a stranger earns rent from your watch, ask one question.",assets/shot_067.jpg
+068,00:04:24:13,00:04:27:12,264.51,2.96,The Rented Watch,detail_crop,push_in,,Who holds the watch while they pay?,assets/shot_068.jpg
+069,00:04:27:12,00:04:31:17,267.46,4.23,The Fake Sale,context_location,pan_right,THE FAKE SALE,"The fake sale. The tag says 200 dollars, crossed out.",assets/shot_069.jpg
+070,00:04:31:17,00:04:36:08,271.69,4.65,The Fake Sale,data_card,static,,"Today, only 80. But did anyone ever pay 200? In 2017,",assets/shot_070.jpg
+071,00:04:36:08,00:04:40:04,276.34,3.8,The Fake Sale,movement_or_document,push_in,,a class action accused Fossil of inventing original prices,assets/shot_071.jpg
+072,00:04:40:04,00:04:44:20,280.14,4.65,The Fake Sale,data_card,static,,"in its outlet stores. Fossil settled in 2019 without admitting wrongdoing,",assets/shot_072.jpg
+073,00:04:44:20,00:04:48:15,284.79,3.8,The Fake Sale,hero_watch_closeup,push_in,,and customers were offered a voucher worth 11 dollars.,assets/shot_073.jpg
+074,00:04:48:15,00:04:51:14,288.59,2.96,The Fake Sale,data_card,static,,Similar lawsuits were reported again in 2025.,assets/shot_074.jpg
+075,00:04:51:14,00:04:55:19,291.55,4.23,The Fake Sale,archive_photo,pull_back,,The crossed-out number works because your brain grabs it first.,assets/shot_075.jpg
+076,00:04:55:19,00:04:59:04,295.77,3.38,The Fake Sale,detail_crop,push_in,,"You stop asking what the watch is worth,",assets/shot_076.jpg
+077,00:04:59:04,00:05:01:17,299.15,2.54,The Fake Sale,context_location,pan_right,,and start counting what you saved.,assets/shot_077.jpg
+078,00:05:01:17,00:05:06:08,301.69,4.65,The Fake Sale,movement_or_document,push_in,,A discount is only real if the first price was real.,assets/shot_078.jpg
+079,00:05:06:08,00:05:10:04,306.34,3.8,The Fake Sale,hero_watch_closeup,push_in,,"If it was printed yesterday, it proves nothing today.",assets/shot_079.jpg
+080,00:05:10:04,00:05:12:17,310.14,2.54,The Secret Signature,archive_photo,pull_back,THE SECRET SIGNATURE,"The secret signature. In the 1790s,",assets/shot_080.jpg
+081,00:05:12:17,00:05:16:12,312.68,3.8,The Secret Signature,detail_crop,push_in,,Abraham-Louis Breguet was the most copied watchmaker in Paris.,assets/shot_081.jpg
+082,00:05:16:12,00:05:20:18,316.48,4.23,The Secret Signature,context_location,pan_right,,Other workshops sold fakes with his name on the dial.,assets/shot_082.jpg
+083,00:05:20:18,00:05:25:09,320.7,4.65,The Secret Signature,data_card,static,,"So in 1795, he invented an answer. With a special machine,",assets/shot_083.jpg
+084,00:05:25:09,00:05:28:18,325.35,3.38,The Secret Signature,movement_or_document,push_in,,"he scratched a tiny signature into the dial,",assets/shot_084.jpg
+085,00:05:28:18,00:05:32:13,328.73,3.8,The Secret Signature,hero_watch_closeup,push_in,,visible only when the light fell from the side.,assets/shot_085.jpg
+086,00:05:32:13,00:05:36:08,332.54,3.8,The Secret Signature,archive_photo,pull_back,,Breguet still places a secret signature on most dials,assets/shot_086.jpg
+087,00:05:36:08,00:05:38:22,336.34,2.54,The Secret Signature,data_card,static,,"today, more than 200 years later.",assets/shot_087.jpg
+088,00:05:38:22,00:05:43:13,338.87,4.65,The Secret Signature,detail_crop,push_in,,The truth about a watch is rarely in the big letters.,assets/shot_088.jpg
+089,00:05:43:13,00:05:48:04,343.52,4.65,The Secret Signature,context_location,pan_right,,It hides in the small detail. Which scam fooled you longest?,assets/shot_089.jpg
+090,00:05:48:04,00:05:52:10,348.17,4.23,The Secret Signature,movement_or_document,push_in,,"Tell me in the comments. Subscribe for the next story,",assets/shot_090.jpg
+091,00:05:52:10,00:05:54:13,352.39,2.11,The Secret Signature,hero_watch_closeup,push_in,,and thank you for watching.,assets/shot_091.jpg

@@ -1,17 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>Rothko Painting</title>
-    <link href="./styles.css" rel="stylesheet">
-  </head>
-  <body>
-    <div class="frame">
-      <div class="canvas">
-        <div class="one"></div>
-        <div class="two"></div>
-        <div class="three"></div>
-      </div>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARVETTE — Exact Watch-Video Editing System</title>
+<link href="./styles.css" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">ARVETTE · Watch Channel Production System</div>
+    <h1>ARVETTE<span>.</span></h1>
+    <p class="lede">The exact editing &amp; script system of
+      <b>Watch Simple</b> (“16 Watch Scams…”) and <b>The Swiss Explainer</b>
+      (“Clint Eastwood…”), rebuilt as a working pipeline for your channel:
+      calm American male voice, faceless photo-led documentary, same timing,
+      same cuts, same credibility — every episode.</p>
+    <div class="pills">
+      <span class="pill"><b>13:00</b> listicle · 16 × ~49s</span>
+      <span class="pill"><b>24:35</b> essay · 6 acts</span>
+      <span class="pill"><b>142</b> words / min voice</span>
+      <span class="pill">Shots every <b>3–5s</b></span>
+      <span class="pill"><b>0</b> hype phrases</span>
     </div>
-  </body>
+  </header>
+
+  <h2>The two reference videos</h2>
+  <p class="sub">Same DNA, two lengths. ARVETTE produces both from one spec —
+     only segment length changes.</p>
+  <div class="refs">
+    <div class="refcard">
+      <div class="meta">WATCH SIMPLE · 13:00 · 16 CHAPTERS</div>
+      <h3>16 Watch Scams That Fool Even Experts</h3>
+      <p class="meta">Listicle. A new trap every 42–56 seconds, each ending on a
+        one-line lesson, then a hard cut to the next title.</p>
+      <ul>
+        <li>Opens mid-scene: date + place + price in 3 sentences</li>
+        <li>Every segment: claim → twist → named source → aphorism</li>
+        <li>22 identical rules encoded in <code>rothko/timing.py</code></li>
+      </ul>
+    </div>
+    <div class="refcard essay">
+      <div class="meta">THE SWISS EXPLAINER · 24:35 · 6 ACTS</div>
+      <h3>Clint Eastwood: Inside The Watch Collection…</h3>
+      <p class="meta">Essay. Paradox hook, three teased payoffs, then evidence
+        argued fairly — including what the record does <i>not</i> show.</p>
+      <ul>
+        <li>Hook = paradox + money tease + mystery tease</li>
+        <li>Origin myth fact-checked on camera (“the dates don’t work”)</li>
+        <li>One comment question at ~35%, soft CTA only at the end</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>The metronome — verified from the published chapters</h2>
+  <p class="sub">16 segments, 13:00 total, average 48.8 s (≈100–130 spoken words
+    each at 142 wpm). This tight 42–56 s window is <b>the</b> style. Our linter
+    rejects scripts outside it.</p>
+  <div class="bars" id="bars"></div>
+
+  <h2>P01–P18 · The exact principles</h2>
+  <p class="sub">Full evidence, timestamps and quotes: <code>docs/01_EXACT_PRINCIPLES.md</code>.
+    The script linter (<code>python3 -m rothko check</code>) enforces P01–P13 automatically.</p>
+  <div class="principles">
+    <div class="principle"><div class="no">P01</div><h3>45-second hook</h3><p>Paradox or shocking fact, one concrete number, at least one open loop by 0:45.</p></div>
+    <div class="principle"><div class="no">P02</div><h3>42–56s segments</h3><p>Listicle metronome. ~110 words per trap. No segment overstays.</p></div>
+    <div class="principle"><div class="no">P03</div><h3>Fixed runtimes</h3><p>13 min listicle / 24 min essay, written to the clock before voicing.</p></div>
+    <div class="principle"><div class="no">P04</div><h3>Fragment titles</h3><p>1–4 words, spoken and shown: “The Frankenwatch.” Hold 1.2–1.8s.</p></div>
+    <div class="principle"><div class="no">P05</div><h3>One number per segment</h3><p>Exact date/price/%. Never “a lot”. Numbers trigger the data card.</p></div>
+    <div class="principle"><div class="no">P06</div><h3>Aphorism ending</h3><p>Last ≤14 words = the lesson. Pause, then cut. E.g. “They were the bait.”</p></div>
+    <div class="principle"><div class="no">P07</div><h3>Sources spoken aloud</h3><p>“The Wall Street Journal revealed…” woven into the line, verified per segment.</p></div>
+    <div class="principle"><div class="no">P08</div><h3>Fairness + hedging</h3><p>Give the other side; say what nobody has established. Credibility engine.</p></div>
+    <div class="principle"><div class="no">P09</div><h3>Address “you”</h3><p>Every segment speaks to the viewer personally, not at a lecture hall.</p></div>
+    <div class="principle"><div class="no">P10</div><h3>Labelled opinion</h3><p>≤1 “To me… / My reading is…” per segment. Never wall-to-wall “I think”.</p></div>
+    <div class="principle"><div class="no">P11</div><h3>One placed question</h3><p>Question hinges launch turns; one comment question at ~35% (essay).</p></div>
+    <div class="principle"><div class="no">P12</div><h3>Soft late CTA</h3><p>Subscribe/like only in the final 10%. End on “Thank you for watching.”</p></div>
+    <div class="principle"><div class="no">P13</div><h3>Zero hype</h3><p>Calm 8–18-word sentences. No “smash that like”, no shouting — ever.</p></div>
+    <div class="principle"><div class="no">P14</div><h3>Clean captions</h3><p>8–10-word sentence-case SRT chunks. Never karaoke word-highlighting.</p></div>
+    <div class="principle"><div class="no">P15</div><h3>3–5s shot rhythm</h3><p>Rotate hero/archive/detail/location/document/data. Slow push-ins on stills.</p></div>
+    <div class="principle"><div class="no">P16</div><h3>Continuous music bed</h3><p>Voice −16 LUFS over a ducked bed; silence only as punctuation.</p></div>
+    <div class="principle"><div class="no">P17</div><h3>≤3-word thumbnails</h3><p>Hero watch + context + 3 huge words. Number/promises in the title.</p></div>
+    <div class="principle"><div class="no">P18</div><h3>Paperwork included</h3><p>Chapters at 0:00, photo credits pinned, AI-visual disclosure in description.</p></div>
+  </div>
+
+  <h2>Timing calculator</h2>
+  <p class="sub">Plan a segment before you write it. At 142 wpm, 110 words ≈ 46 s — inside the window.</p>
+  <div class="calc">
+    <div>
+      <label for="segs">Segments / acts</label>
+      <input type="number" id="segs" value="16" min="1" max="30">
+      <div class="hint">16 = full listicle · 8 = half-length pilot · 6 long acts = essay</div>
+      <label for="words">Words per segment</label>
+      <input type="number" id="words" value="110" min="30" max="700">
+      <div class="hint">Listicle target 100–130 · essay act 350–550</div>
+      <label for="wpm">Narration pace: <span id="wpmval">142</span> wpm</label>
+      <input type="range" id="wpm" min="120" max="165" value="142">
+      <div class="hint">Calm documentary range 135–150. The references sit at ~142.</div>
+    </div>
+    <div class="result" aria-live="polite">
+      <div class="big" id="runtime">12.4 min</div>
+      <div id="perseg">46 s per segment</div>
+      <span class="verdict" id="verdict">IN THE 42–56s WINDOW</span>
+      <p id="advice"></p>
+    </div>
+  </div>
+
+  <h2>Two templates, one system</h2>
+  <table>
+    <tr><th></th><th>Listicle — 13 min</th><th>Essay — 24 min</th></tr>
+    <tr><td><b>Hook</b></td><td>Mid-scene: date + price + twist</td><td>Paradox + 3 teased payoffs</td></tr>
+    <tr><td><b>Units</b></td><td>16 traps × 42–56 s</td><td>6 acts × 150–240 s</td></tr>
+    <tr><td><b>Signature move</b></td><td>Aphorism ending, hard cut to next title</td><td>Fact-check the myth; “what the record shows is…”</td></tr>
+    <tr><td><b>Template</b></td><td><code>templates/listicle_16.json</code></td><td><code>templates/essay_6acts.json</code></td></tr>
+  </table>
+
+  <h2>Produce one episode</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Title first</h3><p>Number + trap, or Person: Inside The Collection. The title is the promise.</p></div>
+    <div class="step"><div class="n">2</div><h3>Research</h3><p>Primary + fairness source per segment, filled into the <code>source</code> field.</p></div>
+    <div class="step"><div class="n">3</div><h3>Write</h3><p>Blueprint per segment: fragment → scene → evidence → twist → hedge → aphorism.</p></div>
+    <div class="step"><div class="n">4</div><h3>Lint &amp; time</h3><p><code>rothko check</code> + <code>rothko timing</code>. Fix shape before voicing.</p></div>
+    <div class="step"><div class="n">5</div><h3>Voice</h3><p>Calm male US, 142 wpm, one WAV per segment, pause before each aphorism.</p></div>
+    <div class="step"><div class="n">6</div><h3>Build</h3><p>Shotlist, SRT, chapters, render command, thumbnail, QC report — one command.</p></div>
+    <div class="step"><div class="n">7</div><h3>Assets &amp; render</h3><p>One 16:9 photo per shot row, licensed/credited. <code>bash render.sh</code> or rebuild in your editor.</p></div>
+    <div class="step"><div class="n">8</div><h3>QC &amp; upload</h3><p><code>docs/06_CHECKLIST.md</code>, chapters pasted, credits pinned, disclosure kept.</p></div>
+  </div>
+  <pre><code>python3 -m rothko build examples/arvette_pilot.json --out out/arvette_pilot \
+        --thumbnail "FAKE\nROLEX\nEXPOSED"
+# → shotlist.csv · captions.srt · chapters.txt · render.sh · thumbnail.svg · qc_report.md</code></pre>
+
+  <h2>Built-in pilot</h2>
+  <p class="sub"><code>examples/arvette_pilot.json</code> — an original 8-segment ARVETTE demo in the
+    exact voice (841 words, every segment inside 42–56 s, 91 shots generated).
+    Scale it to 16 segments for a full episode. Pre-built package in <code>out/arvette_pilot/</code>.
+    Demo facts must be re-verified per its <code>source</code> fields before publishing.</p>
+
+  <footer>
+    ARVETTE system v1.0 · Evidence: Watch Simple 04B6IjUhFRA (13:00) + The Swiss Explainer zouT-j7zq4Y (24:35) ·
+    Docs: 01 Principles · 02 Editing Spec · 03 Script System · 04 Thumbnails · 05 Workflow · 06 Checklist
+  </footer>
+</div>
+
+<script>
+var SEGMENTS = [
+  ["The Frankenwatch",56],["The Superclone",51],["The Auction Trick",49],
+  ["“In-House”",46],["“Swiss Made”",42],["The Waiting List",43],
+  ["The Rented Rolex",53],["The Vanishing Dealer",50],["The Stolen Legend",47],
+  ["The Free Watch",44],["The Fake Sale",46],["The Borrowed Birthday",56],
+  ["The Needle-Free Smartwatch",47],["The Roadside Rolex",45],
+  ["The Safe Investment",49],["The Secret Signature",56]
+];
+var bars = document.getElementById("bars");
+SEGMENTS.forEach(function (s) {
+  var row = document.createElement("div");
+  row.className = "bar-row";
+  row.innerHTML = '<span class="name">' + s[0] + '</span>' +
+    '<span class="track"><span class="fill" style="display:block;width:' +
+    Math.round(s[1] / 60 * 100) + '%"></span></span>' +
+    '<span class="secs">' + s[1] + 's</span>';
+  bars.appendChild(row);
+});
+
+function calc() {
+  var segs = Math.max(1, +document.getElementById("segs").value || 1);
+  var words = Math.max(1, +document.getElementById("words").value || 1);
+  var wpm = +document.getElementById("wpm").value;
+  document.getElementById("wpmval").textContent = wpm;
+  var perSeg = words / wpm * 60;
+  var totalMin = perSeg * segs / 60;
+  document.getElementById("runtime").textContent = totalMin.toFixed(1) + " min";
+  document.getElementById("perseg").textContent =
+    Math.round(perSeg) + " s per segment · " + (segs * words) + " words total";
+  var v = document.getElementById("verdict"), advice = document.getElementById("advice");
+  var inListicle = perSeg >= 42 && perSeg <= 56;
+  var inEssayAct = perSeg >= 150 && perSeg <= 240;
+  if (inListicle) {
+    v.textContent = "IN THE 42–56s WINDOW ✓"; v.className = "verdict";
+    advice.textContent = totalMin >= 12 && totalMin <= 14
+      ? "Full 13-minute listicle territory. This is the Watch Simple shape."
+      : "Segment timing is right; adjust segment count toward 16 for a full episode.";
+  } else if (inEssayAct) {
+    v.textContent = "ESSAY ACT SIZE ✓"; v.className = "verdict";
+    advice.textContent = "Act length matches the 24-minute essay. Six acts ≈ 22–26 min.";
+  } else {
+    v.className = "verdict bad";
+    if (perSeg < 42) {
+      v.textContent = "TOO SHORT — ADD WORDS";
+      advice.textContent = "Target ~" + Math.round(49 * wpm / 60) + " words per segment for a 49 s beat.";
+    } else {
+      v.textContent = "TOO LONG FOR A CHAPTER";
+      advice.textContent = "Either trim to ~" + Math.round(49 * wpm / 60) + " words, or treat this as an essay act (150–240 s).";
+    }
+  }
+}
+["segs", "words", "wpm"].forEach(function (id) {
+  document.getElementById(id).addEventListener("input", calc);
+});
+calc();
+</script>
+</body>
 </html>

@@ -1,0 +1,72 @@
+{
+  "format": "listicle",
+  "wpm": 142,
+  "total_seconds": 355.4,
+  "total_words": 841,
+  "segments": [
+    {
+      "id": "01-frankenwatch",
+      "title": "The Frankenwatch",
+      "words": 102,
+      "seconds": 43.1,
+      "start": 0.0,
+      "in_range": true
+    },
+    {
+      "id": "02-superclone",
+      "title": "The Superclone",
+      "words": 109,
+      "seconds": 46.1,
+      "start": 43.1,
+      "in_range": true
+    },
+    {
+      "id": "03-auction-trick",
+      "title": "The Auction Trick",
+      "words": 114,
+      "seconds": 48.2,
+      "start": 89.2,
+      "in_range": true
+    },
+    {
+      "id": "04-swiss-made",
+      "title": "Swiss Made",
+      "words": 101,
+      "seconds": 42.7,
+      "start": 137.3,
+      "in_range": true
+    },
+    {
+      "id": "05-waiting-list",
+      "title": "The Waiting List",
+      "words": 101,
+      "seconds": 42.7,
+      "start": 180.0,
+      "in_range": true
+    },
+    {
+      "id": "06-rented-watch",
+      "title": "The Rented Watch",
+      "words": 108,
+      "seconds": 45.6,
+      "start": 222.7,
+      "in_range": true
+    },
+    {
+      "id": "07-fake-sale",
+      "title": "The Fake Sale",
+      "words": 101,
+      "seconds": 42.7,
+      "start": 268.3,
+      "in_range": true
+    },
+    {
+      "id": "08-secret-signature",
+      "title": "The Secret Signature",
+      "words": 105,
+      "seconds": 44.4,
+      "start": 311.0,
+      "in_range": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "channel_name": "ARVETTE",
+  "tagline": "Luxury watch stories, scams, and the small details nobody told you to look for.",
+  "voice": {
+    "gender": "masculine",
+    "accent": "en-US",
+    "tone": "calm, measured, documentary explainer — never shouting, never slang, never hype",
+    "pace_words_per_minute": 142,
+    "pace_range": [135, 150],
+    "reference_feel": "Watch Simple (04B6IjUhFRA) and The Swiss Explainer (zouT-j7zq4Y)"
+  },
+  "master_spec": {
+    "resolution": "1920x1080",
+    "fps": 25,
+    "codec_video": "H.264, CRF 18, preset medium",
+    "codec_audio": "AAC 192 kbps",
+    "voice_loudness_lufs": -16,
+    "true_peak_db": -1.5,
+    "music_bed_db_under_voice": -30,
+    "shot_seconds": [3.0, 5.0],
+    "chapter_card_hold_seconds": [1.2, 1.8]
+  },
+  "formats": {
+    "listicle": {
+      "runtime_target_minutes": [12, 14],
+      "segment_count": 16,
+      "segment_seconds": [42, 56],
+      "segment_words_target": [100, 130]
+    },
+    "essay": {
+      "runtime_target_minutes": [22, 26],
+      "act_count": [6, 8],
+      "act_seconds": [150, 240]
+    }
+  },
+  "description_boilerplate": {
+    "disclaimer": "This video is for educational purposes only and is not financial, legal or medical advice. ARVETTE is an independent channel and is not affiliated with or endorsed by any of the brands mentioned. All brand and model names are trademarks of their respective owners.",
+    "ai_media_disclaimer": "Some photos and video materials featured in this content were created or enhanced using artificial intelligence. As a result, certain visual details may differ slightly from real-life appearances. These creative elements are used solely to enrich the storytelling, illustrate concepts more vividly, and provide an inspiring visual experience for our audience.",
+    "credits_line": "Image & video credits (cropped/resized; licences: creativecommons.org/licenses); links to every photo in the pinned comment."
+  }
+}
