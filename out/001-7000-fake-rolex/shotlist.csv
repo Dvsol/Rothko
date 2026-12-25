@@ -1,0 +1,219 @@
+shot,start_tc,end_tc,start_s,duration_s,segment,shot_type,motion,on_screen_text,narration,asset
+001,00:00:00:00,00:00:04:06,0.0,4.23,"The $7,000 Fake",hero_watch_closeup,push_in,"THE $7,000 FAKE","The $7,000 fake. In March 2016, police in Clayton, Missouri,",assets/shot_001.jpg
+002,00:00:04:06,00:00:06:19,4.23,2.54,"The $7,000 Fake",archive_photo,pull_back,,described a trade that sounded simple.,assets/shot_002.jpg
+003,00:00:06:19,00:00:10:14,6.76,3.8,"The $7,000 Fake",detail_crop,push_in,,"One man would swap his $7,000 Rolex Submariner for",assets/shot_003.jpg
+004,00:00:10:14,00:00:16:12,10.56,5.92,"The $7,000 Fake",data_card,static,,a more expensive Rolex Daytona. He only had to add $993 to fetch that,assets/shot_004.jpg
+005,00:00:16:12,00:00:19:11,16.48,2.96,"The $7,000 Fake",context_location,pan_right,,Daytona from a St. Louis pawn shop.,assets/shot_005.jpg
+006,00:00:19:11,00:00:23:06,19.44,3.8,"The $7,000 Fake",movement_or_document,push_in,,The watches changed hands in a jeweller's car park.,assets/shot_006.jpg
+007,00:00:23:06,00:00:27:12,23.24,4.23,"The $7,000 Fake",hero_watch_closeup,push_in,,A supposed security guard told them to move their cars.,assets/shot_007.jpg
+008,00:00:27:12,00:00:31:07,27.46,3.8,"The $7,000 Fake",archive_photo,pull_back,,Then the other man drove away with the Submariner.,assets/shot_008.jpg
+009,00:00:31:07,00:00:35:02,31.27,3.8,"The $7,000 Fake",detail_crop,push_in,,"The watch left behind was fake. Inside the jeweller's,",assets/shot_009.jpg
+010,00:00:35:02,00:00:38:11,35.07,3.38,"The $7,000 Fake",context_location,pan_right,,staff had never heard of the security guard.,assets/shot_010.jpg
+011,00:00:38:11,00:00:41:21,38.45,3.38,"The $7,000 Fake",movement_or_document,push_in,,The swap was never really about two watches.,assets/shot_011.jpg
+012,00:00:41:21,00:00:44:20,41.83,2.96,"The $7,000 Fake",hero_watch_closeup,push_in,,It was about one very convincing story.,assets/shot_012.jpg
+013,00:00:44:20,00:00:48:04,44.79,3.38,The Missouri Swap,archive_photo,pull_back,THE MISSOURI SWAP,The Missouri swap. The agreement came through Craigslist.,assets/shot_013.jpg
+014,00:00:48:04,00:00:51:24,48.17,3.8,The Missouri Swap,detail_crop,push_in,,"A Kansas City sales executive would trade his Submariner,",assets/shot_014.jpg
+015,00:00:51:24,00:00:56:15,51.97,4.65,The Missouri Swap,context_location,pan_right,,"worth about $7,000, toward a Daytona. The other man, police said,",assets/shot_015.jpg
+016,00:00:56:15,00:01:00:11,56.62,3.8,The Missouri Swap,data_card,static,,needed $993 before that Daytona could leave a pawn,assets/shot_016.jpg
+017,00:01:00:11,00:01:04:16,60.42,4.23,The Missouri Swap,movement_or_document,push_in,,shop in St. Louis. So the buyer paid the cash.,assets/shot_017.jpg
+018,00:01:04:16,00:01:07:05,64.65,2.54,The Missouri Swap,hero_watch_closeup,push_in,,He also handed over the Submariner.,assets/shot_018.jpg
+019,00:01:07:05,00:01:09:18,67.18,2.54,The Missouri Swap,archive_photo,pull_back,,"In return he received a Daytona,",assets/shot_019.jpg
+020,00:01:09:18,00:01:13:13,69.72,3.8,The Missouri Swap,detail_crop,push_in,,and a story that Simon's Jewelers in Clayton was,assets/shot_020.jpg
+021,00:01:13:13,00:01:16:23,73.52,3.38,The Missouri Swap,context_location,pan_right,,holding its documentation. Notice what that story does.,assets/shot_021.jpg
+022,00:01:16:23,00:01:19:11,76.9,2.54,The Missouri Swap,movement_or_document,push_in,,The pawn shop explains the cash.,assets/shot_022.jpg
+023,00:01:19:11,00:01:21:24,79.44,2.54,The Missouri Swap,hero_watch_closeup,push_in,,The jeweller explains the missing papers.,assets/shot_023.jpg
+024,00:01:21:24,00:01:25:19,81.97,3.8,The Missouri Swap,archive_photo,pull_back,,By the time the victim walked through the jeweller's,assets/shot_024.jpg
+025,00:01:25:19,00:01:28:18,85.77,2.96,The Missouri Swap,detail_crop,push_in,,"door, every question already had an answer.",assets/shot_025.jpg
+026,00:01:28:18,00:01:34:16,88.73,5.92,The Missouri Swap,context_location,pan_right,,He was holding a watch. He was not holding the watch he had just,assets/shot_026.jpg
+027,00:01:34:16,00:01:35:12,94.65,0.85,The Missouri Swap,movement_or_document,push_in,,paid for.,assets/shot_027.jpg
+028,00:01:35:12,00:01:40:14,95.49,5.07,The Fake Guard,hero_watch_closeup,push_in,THE FAKE GUARD,The fake guard. The two men went to Simon's Jewelers in Clayton,assets/shot_028.jpg
+029,00:01:40:14,00:01:44:09,100.56,3.8,The Fake Guard,archive_photo,pull_back,,and swapped the watches in the rear car park.,assets/shot_029.jpg
+030,00:01:44:09,00:01:49:11,104.37,5.07,The Fake Guard,detail_crop,push_in,,Then a security guard appeared and told them to move their cars.,assets/shot_030.jpg
+031,00:01:49:11,00:01:53:06,109.44,3.8,The Fake Guard,context_location,pan_right,,Police said the other man got into his car,assets/shot_031.jpg
+032,00:01:53:06,00:01:57:22,113.24,4.65,The Fake Guard,movement_or_document,push_in,,"with the victim's Rolex and left. When the victim went inside,",assets/shot_032.jpg
+033,00:01:57:22,00:02:00:21,117.89,2.96,The Fake Guard,hero_watch_closeup,push_in,,staff gave him two pieces of news.,assets/shot_033.jpg
+034,00:02:00:21,00:02:03:20,120.85,2.96,The Fake Guard,archive_photo,pull_back,,The Daytona he was holding was fake.,assets/shot_034.jpg
+035,00:02:03:20,00:02:07:15,123.8,3.8,The Fake Guard,detail_crop,push_in,,And the security guard he had just obeyed did,assets/shot_035.jpg
+036,00:02:07:15,00:02:10:14,127.61,2.96,The Fake Guard,context_location,pan_right,,not work for the store at all.,assets/shot_036.jpg
+037,00:02:10:14,00:02:13:13,130.56,2.96,The Fake Guard,data_card,static,,"Police said the man, 31-year-old Ravindar Lalsandhu,",assets/shot_037.jpg
+038,00:02:13:13,00:02:19:11,133.52,5.92,The Fake Guard,movement_or_document,push_in,,was charged with felony stealing. They also said he may have had another person,assets/shot_038.jpg
+039,00:02:19:11,00:02:24:13,139.44,5.07,The Fake Guard,hero_watch_closeup,push_in,,working with him. The uniform was never the trick. The authority was.,assets/shot_039.jpg
+040,00:02:24:13,00:02:28:08,144.51,3.8,The Florida Seller,archive_photo,pull_back,THE FLORIDA SELLER,"The Florida seller. A month earlier, in February 2016,",assets/shot_040.jpg
+041,00:02:28:08,00:02:32:13,148.31,4.23,The Florida Seller,detail_crop,push_in,,"another Submariner disappeared in Valrico, Florida. Joe Colbert had bought",assets/shot_041.jpg
+042,00:02:32:13,00:02:35:02,152.54,2.54,The Florida Seller,context_location,pan_right,,and sold Rolex watches for years.,assets/shot_042.jpg
+043,00:02:35:02,00:02:38:22,155.07,3.8,The Florida Seller,data_card,static,,"He posted a Craigslist advert for his $6,900 Rolex,",assets/shot_043.jpg
+044,00:02:38:22,00:02:41:21,158.87,2.96,The Florida Seller,movement_or_document,push_in,,a 2012 Submariner with a ceramic bezel.,assets/shot_044.jpg
+045,00:02:41:21,00:02:45:16,161.83,3.8,The Florida Seller,hero_watch_closeup,push_in,,A man answered and came to look at it.,assets/shot_045.jpg
+046,00:02:45:16,00:02:49:21,165.63,4.23,The Florida Seller,archive_photo,pull_back,,Colbert later said he thought the meeting place felt safe.,assets/shot_046.jpg
+047,00:02:49:21,00:02:53:17,169.86,3.8,The Florida Seller,detail_crop,push_in,,At one point the man walked outside to show,assets/shot_047.jpg
+048,00:02:53:17,00:02:56:15,173.66,2.96,The Florida Seller,context_location,pan_right,,the watch to a woman waiting nearby.,assets/shot_048.jpg
+049,00:02:56:15,00:02:59:14,176.62,2.96,The Florida Seller,movement_or_document,push_in,,"He came back, handed Colbert a watch,",assets/shot_049.jpg
+050,00:02:59:14,00:03:05:12,179.58,5.92,The Florida Seller,hero_watch_closeup,push_in,,and did not buy anything. Then he left in a dark blue pickup truck.,assets/shot_050.jpg
+051,00:03:05:12,00:03:09:07,185.49,3.8,The Florida Seller,archive_photo,pull_back,,The seller still had a Rolex in his hand.,assets/shot_051.jpg
+052,00:03:09:07,00:03:12:17,189.3,3.38,The Florida Seller,detail_crop,push_in,,It resembled his. That was precisely the point.,assets/shot_052.jpg
+053,00:03:12:17,00:03:16:01,192.68,3.38,It Rattled,context_location,pan_right,IT RATTLED,"It rattled. That same night in February 2016,",assets/shot_053.jpg
+054,00:03:16:01,00:03:19:21,196.06,3.8,It Rattled,movement_or_document,push_in,,Colbert went home and took the watch from its,assets/shot_054.jpg
+055,00:03:19:21,00:03:23:06,199.86,3.38,It Rattled,hero_watch_closeup,push_in,,box to put it back in his safe.,assets/shot_055.jpg
+056,00:03:23:06,00:03:26:05,203.24,2.96,It Rattled,archive_photo,pull_back,,"He heard a noise. The bracelet rattled,",assets/shot_056.jpg
+057,00:03:26:05,00:03:29:04,206.2,2.96,It Rattled,detail_crop,push_in,,and he knew that was not correct.,assets/shot_057.jpg
+058,00:03:29:04,00:03:32:24,209.15,3.8,It Rattled,context_location,pan_right,,"Then he checked the serial number inside the watch,",assets/shot_058.jpg
+059,00:03:32:24,00:03:38:11,212.96,5.49,It Rattled,movement_or_document,push_in,,and it was wrong. His words to reporters were simple: he felt sick,assets/shot_059.jpg
+060,00:03:38:11,00:03:43:13,218.45,5.07,It Rattled,hero_watch_closeup,push_in,,to his stomach. He reviewed his surveillance video and saw the man,assets/shot_060.jpg
+061,00:03:43:13,00:03:47:19,223.52,4.23,It Rattled,archive_photo,pull_back,,ruffling his pockets before he even walked out the door.,assets/shot_061.jpg
+062,00:03:47:19,00:03:52:10,227.75,4.65,It Rattled,detail_crop,push_in,,Colbert believed the switch had happened right in front of him.,assets/shot_062.jpg
+063,00:03:52:10,00:03:56:05,232.39,3.8,It Rattled,context_location,pan_right,,The fake gave itself away twice. First by sound.,assets/shot_063.jpg
+064,00:03:56:05,00:04:00:00,236.2,3.8,It Rattled,movement_or_document,push_in,,Then by number. A collector can forgive a scratch.,assets/shot_064.jpg
+065,00:04:00:00,00:04:04:16,240.0,4.65,It Rattled,hero_watch_closeup,push_in,,He cannot forgive a serial that belongs to somebody else's watch.,assets/shot_065.jpg
+066,00:04:04:16,00:04:08:22,244.65,4.23,Evan White,archive_photo,pull_back,EVAN WHITE,Evan White. That was the name the man gave Colbert.,assets/shot_066.jpg
+067,00:04:08:22,00:04:12:06,248.87,3.38,Evan White,detail_crop,push_in,,It was almost certainly not his real name.,assets/shot_067.jpg
+068,00:04:12:06,00:04:15:05,252.25,2.96,Evan White,context_location,pan_right,,"According to the Hillsborough County Sheriff's Office,",assets/shot_068.jpg
+069,00:04:15:05,00:04:19:00,255.21,3.8,Evan White,movement_or_document,push_in,,he was a white man in his mid-20s to,assets/shot_069.jpg
+070,00:04:19:00,00:04:21:24,259.01,2.96,Evan White,hero_watch_closeup,push_in,,"mid-30s, about 5 feet 8 inches tall,",assets/shot_070.jpg
+071,00:04:21:24,00:04:25:09,261.97,3.38,Evan White,data_card,static,,"roughly 200 pounds, with a short fade haircut.",assets/shot_071.jpg
+072,00:04:25:09,00:04:30:11,265.35,5.07,Evan White,archive_photo,pull_back,,"He left in a newer, dark blue Chevrolet pickup with tinted windows.",assets/shot_072.jpg
+073,00:04:30:11,00:04:34:06,270.42,3.8,Evan White,detail_crop,push_in,,A thin woman with short dark hair was seen,assets/shot_073.jpg
+074,00:04:34:06,00:04:38:22,274.23,4.65,Evan White,context_location,pan_right,,inside the truck. Deputies asked the public for help identifying him,assets/shot_074.jpg
+075,00:04:38:22,00:04:43:02,278.87,4.23,Evan White,data_card,static,,"and offered a reward of up to $3,000 for information.",assets/shot_075.jpg
+076,00:04:43:02,00:04:46:23,283.1,3.8,Evan White,movement_or_document,push_in,,"In February 2016, that is where the record stops.",assets/shot_076.jpg
+077,00:04:46:23,00:04:50:07,286.9,3.38,Evan White,data_card,static,,"As far as anyone knew in February 2016,",assets/shot_077.jpg
+078,00:04:50:07,00:04:54:02,290.28,3.8,Evan White,hero_watch_closeup,push_in,,nobody knew whether the real Submariner ever came back.,assets/shot_078.jpg
+079,00:04:54:02,00:04:58:18,294.08,4.65,Evan White,archive_photo,pull_back,,A false name costs nothing. A true serial number costs everything.,assets/shot_079.jpg
+080,00:04:58:18,00:05:01:07,298.73,2.54,The $500 Clone,detail_crop,push_in,THE $500 CLONE,"The $500 clone. Ten years later,",assets/shot_080.jpg
+081,00:05:01:07,00:05:05:12,301.27,4.23,The $500 Clone,data_card,static,,"the fake Rolex had changed its job. In August 2026,",assets/shot_081.jpg
+082,00:05:05:12,00:05:09:07,305.49,3.8,The $500 Clone,context_location,pan_right,,reporters at WIRED bought three counterfeit Rolexes online for,assets/shot_082.jpg
+083,00:05:09:07,00:05:13:24,309.3,4.65,The $500 Clone,data_card,static,,"a combined $1,704. A Submariner cost $438. A Daytona cost $768.",assets/shot_083.jpg
+084,00:05:13:24,00:05:18:04,313.94,4.23,The $500 Clone,movement_or_document,push_in,,And an Oyster Perpetual with a multicoloured dial cost $498.,assets/shot_084.jpg
+085,00:05:18:04,00:05:21:03,318.17,2.96,The $500 Clone,hero_watch_closeup,push_in,,"Even then, the clones made a mistake.",assets/shot_085.jpg
+086,00:05:21:03,00:05:24:23,321.13,3.8,The $500 Clone,archive_photo,pull_back,,WIRED ordered a 36-millimetre watch. A 41-millimetre watch arrived.,assets/shot_086.jpg
+087,00:05:24:23,00:05:27:12,324.93,2.54,The $500 Clone,detail_crop,push_in,,"In the replica communities WIRED described,",assets/shot_087.jpg
+088,00:05:27:12,00:05:30:21,327.46,3.38,The $500 Clone,context_location,pan_right,,the best fakes carry a grading nickname: NWBIG.,assets/shot_088.jpg
+089,00:05:30:21,00:05:33:20,330.85,2.96,The $500 Clone,movement_or_document,push_in,,"It means, not worth buying in genuine.",assets/shot_089.jpg
+090,00:05:33:20,00:05:38:01,333.8,4.23,The $500 Clone,hero_watch_closeup,push_in,,That phrase tells you how this market talks about itself.,assets/shot_090.jpg
+091,00:05:38:01,00:05:41:21,338.03,3.8,The $500 Clone,archive_photo,pull_back,,The point is no longer to imitate a Rolex,assets/shot_091.jpg
+092,00:05:41:21,00:05:47:08,341.83,5.49,The $500 Clone,detail_crop,push_in,,"from across the street. The point is to survive the counter, the photograph,",assets/shot_092.jpg
+093,00:05:47:08,00:05:49:00,347.32,1.69,The $500 Clone,context_location,pan_right,,and the first handshake.,assets/shot_093.jpg
+094,00:05:49:00,00:05:54:02,349.01,5.07,The Boutique Test,movement_or_document,push_in,THE BOUTIQUE TEST,The boutique test. WIRED took the $498 Oyster Perpetual to Rolex's flagship,assets/shot_094.jpg
+095,00:05:54:02,00:05:56:15,354.08,2.54,The Boutique Test,hero_watch_closeup,push_in,,London store on Old Bond Street.,assets/shot_095.jpg
+096,00:05:56:15,00:05:59:14,356.62,2.96,The Boutique Test,archive_photo,pull_back,,The request was small: shorten the bracelet.,assets/shot_096.jpg
+097,00:05:59:14,00:06:02:03,359.58,2.54,The Boutique Test,detail_crop,push_in,,"A reporter handed over the watch,",assets/shot_097.jpg
+098,00:06:02:03,00:06:04:16,362.11,2.54,The Boutique Test,context_location,pan_right,,"did not claim it was genuine,",assets/shot_098.jpg
+099,00:06:04:16,00:06:07:15,364.65,2.96,The Boutique Test,movement_or_document,push_in,,and did not say it was fake.,assets/shot_099.jpg
+100,00:06:07:15,00:06:11:10,367.61,3.8,The Boutique Test,hero_watch_closeup,push_in,,Staff in white lab coats examined it behind glass.,assets/shot_100.jpg
+101,00:06:11:10,00:06:14:20,371.41,3.38,The Boutique Test,archive_photo,pull_back,,They removed the links. They complimented the watch.,assets/shot_101.jpg
+102,00:06:14:20,00:06:17:19,374.79,2.96,The Boutique Test,detail_crop,push_in,,"Then they handed it back, perfectly sized,",assets/shot_102.jpg
+103,00:06:17:19,00:06:21:14,377.75,3.8,The Boutique Test,context_location,pan_right,,with the spare links placed in a tiny paper,assets/shot_103.jpg
+104,00:06:21:14,00:06:25:09,381.55,3.8,The Boutique Test,movement_or_document,push_in,,"bag marked with the Rolex crown. To be fair,",assets/shot_104.jpg
+105,00:06:25:09,00:06:28:08,385.35,2.96,The Boutique Test,hero_watch_closeup,push_in,,nobody had asked them to authenticate it.,assets/shot_105.jpg
+106,00:06:28:08,00:06:31:07,388.31,2.96,The Boutique Test,archive_photo,pull_back,,"A bracelet adjustment is hospitality, not forensics.",assets/shot_106.jpg
+107,00:06:31:07,00:06:33:20,391.27,2.54,The Boutique Test,detail_crop,push_in,,But that fairness cuts both ways.,assets/shot_107.jpg
+108,00:06:33:20,00:06:38:01,393.8,4.23,The Boutique Test,context_location,pan_right,,If a service counter cannot be expected to spot it.,assets/shot_108.jpg
+109,00:06:38:01,00:06:41:10,398.03,3.38,The Boutique Test,movement_or_document,push_in,,What is the buyer supposed to rely on?,assets/shot_109.jpg
+110,00:06:41:10,00:06:44:09,401.41,2.96,Under the Loupe,hero_watch_closeup,push_in,UNDER THE LOUPE,"Under the loupe, at 10 times magnification.",assets/shot_110.jpg
+111,00:06:44:09,00:06:48:04,404.37,3.8,Under the Loupe,archive_photo,pull_back,,"WIRED then took all three clones to Adrian Hailwood,",assets/shot_111.jpg
+112,00:06:48:04,00:06:51:24,408.17,3.8,Under the Loupe,detail_crop,push_in,,who authenticates watches for the auction platform Watch Collecting.,assets/shot_112.jpg
+113,00:06:51:24,00:06:56:05,411.97,4.23,Under the Loupe,context_location,pan_right,,"Under magnification, the story changed. The bracelet screws, he said,",assets/shot_113.jpg
+114,00:06:56:05,00:07:02:03,416.2,5.92,Under the Loupe,movement_or_document,push_in,,"really are not very round. The underside of a clasp was, in his words,",assets/shot_114.jpg
+115,00:07:02:03,00:07:07:15,422.11,5.49,Under the Loupe,hero_watch_closeup,push_in,,very much raw metal. A Rolex logo on one bracelet looked as if,assets/shot_115.jpg
+116,00:07:07:15,00:07:11:10,427.61,3.8,Under the Loupe,archive_photo,pull_back,,"it had been milled out amateurishly, almost, he said,",assets/shot_116.jpg
+117,00:07:11:10,00:07:14:09,431.41,2.96,Under the Loupe,detail_crop,push_in,,with a Dremel. His advice was practical.,assets/shot_117.jpg
+118,00:07:14:09,00:07:18:04,434.37,3.8,Under the Loupe,context_location,pan_right,,Because much of a superclone's budget goes into the,assets/shot_118.jpg
+119,00:07:18:04,00:07:22:20,438.17,4.65,Under the Loupe,movement_or_document,push_in,,"dial, inspect everything else. The dial is what the seller photographs.",assets/shot_119.jpg
+120,00:07:22:20,00:07:26:05,442.82,3.38,Under the Loupe,hero_watch_closeup,push_in,,The clasp is what the faker negotiates with.,assets/shot_120.jpg
+121,00:07:26:05,00:07:28:18,446.2,2.54,Under the Loupe,archive_photo,pull_back,,Fakes rarely fail where everybody looks.,assets/shot_121.jpg
+122,00:07:28:18,00:07:31:17,448.73,2.96,Under the Loupe,detail_crop,push_in,,They fail where the light never lands.,assets/shot_122.jpg
+123,00:07:31:17,00:07:36:19,451.69,5.07,The Wrong Movement,context_location,pan_right,THE WRONG MOVEMENT,The wrong movement. Opening the WIRED clone revealed a replica movement that,assets/shot_123.jpg
+124,00:07:36:19,00:07:41:00,456.76,4.23,The Wrong Movement,movement_or_document,push_in,,"looked, at first glance, very much like the real thing.",assets/shot_124.jpg
+125,00:07:41:00,00:07:45:05,460.99,4.23,The Wrong Movement,hero_watch_closeup,push_in,,Then Hailwood pointed to one component: a balance regulating arm.,assets/shot_125.jpg
+126,00:07:45:05,00:07:48:15,465.21,3.38,The Wrong Movement,data_card,static,,Rolex has not used that design since 1957.,assets/shot_126.jpg
+127,00:07:48:15,00:07:53:06,468.59,4.65,The Wrong Movement,archive_photo,pull_back,,"Modern Rolex movements use free-sprung balances. In its bid to imitate,",assets/shot_127.jpg
+128,00:07:53:06,00:07:57:01,473.24,3.8,The Wrong Movement,detail_crop,push_in,,the clone had copied the wrong century of watchmaking.,assets/shot_128.jpg
+129,00:07:57:01,00:08:01:07,477.04,4.23,The Wrong Movement,context_location,pan_right,,Authentication guides make the same point from the other direction.,assets/shot_129.jpg
+130,00:08:01:07,00:08:03:20,481.27,2.54,The Wrong Movement,movement_or_document,push_in,,The calibre must match the reference.,assets/shot_130.jpg
+131,00:08:03:20,00:08:07:15,483.8,3.8,The Wrong Movement,hero_watch_closeup,push_in,,A movement from the wrong generation turns a convincing,assets/shot_131.jpg
+132,00:08:07:15,00:08:11:10,487.61,3.8,The Wrong Movement,archive_photo,pull_back,,watch into a watch that never left the factory.,assets/shot_132.jpg
+133,00:08:11:10,00:08:15:16,491.41,4.23,The Wrong Movement,detail_crop,push_in,,The case can lie beautifully. The dial can lie beautifully.,assets/shot_133.jpg
+134,00:08:15:16,00:08:21:14,495.63,5.92,The Wrong Movement,context_location,pan_right,,"The balance wheel keeps receipts. Open the back, and the argument is usually over.",assets/shot_134.jpg
+135,00:08:21:14,00:08:25:09,501.55,3.8,One in Ten,movement_or_document,push_in,ONE IN TEN,One in ten. That was Watchfinder's experience in 2023.,assets/shot_135.jpg
+136,00:08:25:09,00:08:28:08,505.35,2.96,One in Ten,hero_watch_closeup,push_in,,"Its chief executive, Arjen van de Vall,",assets/shot_136.jpg
+137,00:08:28:08,00:08:32:03,508.31,3.8,One in Ten,archive_photo,pull_back,,told Bloomberg that around one in ten luxury watches,assets/shot_137.jpg
+138,00:08:32:03,00:08:36:19,512.11,4.65,One in Ten,detail_crop,push_in,,offered to the pre-owned specialist had been found to be fake.,assets/shot_138.jpg
+139,00:08:36:19,00:08:39:18,516.76,2.96,One in Ten,context_location,pan_right,,Roughly half of those fakes were Rolexes.,assets/shot_139.jpg
+140,00:08:39:18,00:08:43:13,519.72,3.8,One in Ten,movement_or_document,push_in,,"His most striking number was about inspection. Years earlier,",assets/shot_140.jpg
+141,00:08:43:13,00:08:46:23,523.52,3.38,One in Ten,hero_watch_closeup,push_in,,about 20 percent of watches needed deeper testing.,assets/shot_141.jpg
+142,00:08:46:23,00:08:50:18,526.9,3.8,One in Ten,data_card,static,,"By 2023, he said, it was around 80 percent.",assets/shot_142.jpg
+143,00:08:50:18,00:08:54:02,530.7,3.38,One in Ten,archive_photo,pull_back,,"Watchfinder answers with a 60-step process: cosmetic checks,",assets/shot_143.jpg
+144,00:08:54:02,00:08:57:12,534.08,3.38,One in Ten,detail_crop,push_in,,"matching serial numbers to documents, checking lost-and-stolen databases,",assets/shot_144.jpg
+145,00:08:57:12,00:09:00:21,537.46,3.38,One in Ten,context_location,pan_right,,and removing the case back when suspicions remain.,assets/shot_145.jpg
+146,00:09:00:21,00:09:05:02,540.85,4.23,One in Ten,movement_or_document,push_in,,So the fair question is not whether fakes reach collectors.,assets/shot_146.jpg
+147,00:09:05:02,00:09:11:00,545.07,5.92,One in Ten,hero_watch_closeup,push_in,,They reach the intake desk. The question is what your seller does before you,assets/shot_147.jpg
+148,00:09:11:00,00:09:12:17,550.99,1.69,One in Ten,archive_photo,pull_back,,ever see the watch.,assets/shot_148.jpg
+149,00:09:12:17,00:09:17:08,552.68,4.65,The Frankenwatch,detail_crop,push_in,THE FRANKENWATCH,The Frankenwatch. The hardest fake is not 100 percent fake at,assets/shot_149.jpg
+150,00:09:17:08,00:09:21:14,557.32,4.23,The Frankenwatch,context_location,pan_right,,all. Watchfinder's chief executive said modern super-fakes are often made,assets/shot_150.jpg
+151,00:09:21:14,00:09:24:13,561.55,2.96,The Frankenwatch,movement_or_document,push_in,,"in a similar way to real watches,",assets/shot_151.jpg
+152,00:09:24:13,00:09:28:08,564.51,3.8,The Frankenwatch,hero_watch_closeup,push_in,,"sometimes with a mix of real and counterfeit parts,",assets/shot_152.jpg
+153,00:09:28:08,00:09:30:21,568.31,2.54,The Frankenwatch,archive_photo,pull_back,,using similar equipment and trained watchmakers.,assets/shot_153.jpg
+154,00:09:30:21,00:09:34:16,570.85,3.8,The Frankenwatch,detail_crop,push_in,,Authentication guides call the result a Frankenwatch: a genuine,assets/shot_154.jpg
+155,00:09:34:16,00:09:38:11,574.65,3.8,The Frankenwatch,context_location,pan_right,,"watch wearing parts it never left the factory with,",assets/shot_155.jpg
+156,00:09:38:11,00:09:41:10,578.45,2.96,The Frankenwatch,movement_or_document,push_in,,or a near-copy upgraded with genuine components.,assets/shot_156.jpg
+157,00:09:41:10,00:09:43:24,581.41,2.54,The Frankenwatch,hero_watch_closeup,push_in,,Each swapped part deletes one test.,assets/shot_157.jpg
+158,00:09:43:24,00:09:46:23,583.94,2.96,The Frankenwatch,archive_photo,pull_back,,A real dial passes the dial test.,assets/shot_158.jpg
+159,00:09:46:23,00:09:49:21,586.9,2.96,The Frankenwatch,detail_crop,push_in,,A real movement passes the movement test.,assets/shot_159.jpg
+160,00:09:49:21,00:09:53:17,589.86,3.8,The Frankenwatch,context_location,pan_right,,That is the danger of judging a watch one,assets/shot_160.jpg
+161,00:09:53:17,00:09:59:04,593.66,5.49,The Frankenwatch,movement_or_document,push_in,,"part at a time. Authentication has to judge the whole object, its papers,",assets/shot_161.jpg
+162,00:09:59:04,00:10:03:10,599.15,4.23,The Frankenwatch,hero_watch_closeup,push_in,,and its history together. Half a watch can be honest.,assets/shot_162.jpg
+163,00:10:03:10,00:10:07:05,603.38,3.8,The Frankenwatch,archive_photo,pull_back,,The story sold with it is what needs checking.,assets/shot_163.jpg
+164,00:10:07:05,00:10:11:21,607.18,4.65,The Wrong Serial,detail_crop,push_in,THE WRONG SERIAL,The wrong serial. Remember how the Florida seller caught his fake?,assets/shot_164.jpg
+165,00:10:11:21,00:10:14:20,611.83,2.96,The Wrong Serial,context_location,pan_right,,Not by the dial. By the number.,assets/shot_165.jpg
+166,00:10:14:20,00:10:17:08,614.79,2.54,The Wrong Serial,movement_or_document,push_in,,"Rolex serials live in specific places,",assets/shot_166.jpg
+167,00:10:17:08,00:10:20:07,617.32,2.96,The Wrong Serial,hero_watch_closeup,push_in,,and the place tells you the era.,assets/shot_167.jpg
+168,00:10:20:07,00:10:24:02,620.28,3.8,The Wrong Serial,archive_photo,pull_back,,"Before 2005, the serial was engraved between the lugs.",assets/shot_168.jpg
+169,00:10:24:02,00:10:29:04,624.08,5.07,The Wrong Serial,data_card,static,,"From 2005 to 2008, it appeared both there and on the rehaut,",assets/shot_169.jpg
+170,00:10:29:04,00:10:31:17,629.15,2.54,The Wrong Serial,detail_crop,push_in,,the inner ring under the crystal.,assets/shot_170.jpg
+171,00:10:31:17,00:10:35:12,631.69,3.8,The Wrong Serial,data_card,static,,"From 2008 onwards, it sits on the rehaut only.",assets/shot_171.jpg
+172,00:10:35:12,00:10:39:18,635.49,4.23,The Wrong Serial,context_location,pan_right,,Modern checks match that rehaut serial to the guarantee card.,assets/shot_172.jpg
+173,00:10:39:18,00:10:43:13,639.72,3.8,The Wrong Serial,movement_or_document,push_in,,A cloned serial creates a different problem: it collides,assets/shot_173.jpg
+174,00:10:43:13,00:10:49:00,643.52,5.49,The Wrong Serial,hero_watch_closeup,push_in,,"with a genuine watch, or matches nothing in the maker's records at all.",assets/shot_174.jpg
+175,00:10:49:00,00:10:51:24,649.01,2.96,The Wrong Serial,archive_photo,pull_back,,The Florida rattle got Joe Colbert's attention.,assets/shot_175.jpg
+176,00:10:51:24,00:10:56:05,651.97,4.23,The Wrong Serial,detail_crop,push_in,,The wrong serial told him the truth. Numbers are small.,assets/shot_176.jpg
+177,00:10:56:05,00:11:00:21,656.2,4.65,The Wrong Serial,context_location,pan_right,,That is exactly why fakers rely on you not reading them.,assets/shot_177.jpg
+178,00:11:00:21,00:11:06:08,660.85,5.49,"Small Date, Big Lie",movement_or_document,push_in,"SMALL DATE, BIG LIE","Small date, big lie. Two optical checks still catch watches that pass a",assets/shot_178.jpg
+179,00:11:06:08,00:11:11:21,666.34,5.49,"Small Date, Big Lie",hero_watch_closeup,push_in,,"handshake. First, the Cyclops. Rolex states that the lens over the date magnifies",assets/shot_179.jpg
+180,00:11:11:21,00:11:14:09,671.83,2.54,"Small Date, Big Lie",archive_photo,pull_back,,"it two and a half times,",assets/shot_180.jpg
+181,00:11:14:09,00:11:19:00,674.37,4.65,"Small Date, Big Lie",detail_crop,push_in,,"so the numeral fills its window. Many counterfeits magnify far less,",assets/shot_181.jpg
+182,00:11:19:00,00:11:23:06,679.01,4.23,"Small Date, Big Lie",context_location,pan_right,,leaving a small date floating in too much empty space.,assets/shot_182.jpg
+183,00:11:23:06,00:11:26:05,683.24,2.96,"Small Date, Big Lie",data_card,static,,"Second, the crystal itself. Since about 2002,",assets/shot_183.jpg
+184,00:11:26:05,00:11:30:00,686.2,3.8,"Small Date, Big Lie",movement_or_document,push_in,,Rolex has laser-etched a tiny coronet into the sapphire,assets/shot_184.jpg
+185,00:11:30:00,00:11:34:16,690.0,4.65,"Small Date, Big Lie",hero_watch_closeup,push_in,,"at six o'clock, built from microscopic dots. Face-on, it nearly disappears.",assets/shot_185.jpg
+186,00:11:34:16,00:11:39:07,694.65,4.65,"Small Date, Big Lie",archive_photo,pull_back,,Tilt the watch under a light and it flickers into view.,assets/shot_186.jpg
+187,00:11:39:07,00:11:42:06,699.3,2.96,"Small Date, Big Lie",detail_crop,push_in,,"Fakes omit it, etch it too deep,",assets/shot_187.jpg
+188,00:11:42:06,00:11:45:05,702.25,2.96,"Small Date, Big Lie",context_location,pan_right,,or put it in the wrong place.,assets/shot_188.jpg
+189,00:11:45:05,00:11:48:04,705.21,2.96,"Small Date, Big Lie",movement_or_document,push_in,,"Neither check is proof by itself. Together,",assets/shot_189.jpg
+190,00:11:48:04,00:11:52:10,708.17,4.23,"Small Date, Big Lie",hero_watch_closeup,push_in,,they are the difference between a photograph and an inspection.,assets/shot_190.jpg
+191,00:11:52:10,00:11:57:12,712.39,5.07,Never Let It Go,archive_photo,pull_back,NEVER LET IT GO,"Never let it go. A Clayton watch expert, Ella Ilyashov of Timekeeps,",assets/shot_191.jpg
+192,00:11:57:12,00:12:00:21,717.46,3.38,Never Let It Go,detail_crop,push_in,,gave reporters her rule after the Missouri swap.,assets/shot_192.jpg
+193,00:12:00:21,00:12:05:02,720.85,4.23,Never Let It Go,context_location,pan_right,,"It can look real, it can feel real, she said.",assets/shot_193.jpg
+194,00:12:05:02,00:12:10:04,725.07,5.07,Never Let It Go,movement_or_document,push_in,,"Until it is opened, you do not know if it is real.",assets/shot_194.jpg
+195,00:12:10:04,00:12:13:24,730.14,3.8,Never Let It Go,hero_watch_closeup,push_in,,Her advice was blunt: never let your merchandise out,assets/shot_195.jpg
+196,00:12:13:24,00:12:17:19,733.94,3.8,Never Let It Go,archive_photo,pull_back,,"of your sight, and buy from a reputable person.",assets/shot_196.jpg
+197,00:12:17:19,00:12:22:20,737.75,5.07,Never Let It Go,detail_crop,push_in,,"In 2026, F.P. Journe told collectors something similar: contact the brand before",assets/shot_197.jpg
+198,00:12:22:20,00:12:26:05,742.82,3.38,Never Let It Go,context_location,pan_right,,"purchasing, and do not buy without professional expertise.",assets/shot_198.jpg
+199,00:12:26:05,00:12:30:00,746.2,3.8,Never Let It Go,movement_or_document,push_in,,Put those warnings together and a buying protocol appears.,assets/shot_199.jpg
+200,00:12:30:00,00:12:32:13,750.0,2.54,Never Let It Go,hero_watch_closeup,push_in,,Keep the watch in your sight.,assets/shot_200.jpg
+201,00:12:32:13,00:12:35:02,752.54,2.54,Never Let It Go,archive_photo,pull_back,,Match the serial to the papers.,assets/shot_201.jpg
+202,00:12:35:02,00:12:37:15,755.07,2.54,Never Let It Go,detail_crop,push_in,,Check the movement against the reference.,assets/shot_202.jpg
+203,00:12:37:15,00:12:41:10,757.61,3.8,Never Let It Go,context_location,pan_right,,"Verify the seller's history, not just the seller's story.",assets/shot_203.jpg
+204,00:12:41:10,00:12:44:20,761.41,3.38,Never Let It Go,movement_or_document,push_in,,Every safeguard is boring. That is the point.,assets/shot_204.jpg
+205,00:12:44:20,00:12:47:19,764.79,2.96,Never Let It Go,hero_watch_closeup,push_in,,Fraud needs an audience in a hurry.,assets/shot_205.jpg
+206,00:12:47:19,00:12:53:17,767.75,5.92,Buy the Seller,archive_photo,pull_back,BUY THE SELLER,"Buy the seller. In Florida, a rattle and a wrong number exposed a swap.",assets/shot_206.jpg
+207,00:12:53:17,00:12:57:01,773.66,3.38,Buy the Seller,detail_crop,push_in,,"In Missouri, a story about a pawn shop",assets/shot_207.jpg
+208,00:12:57:01,00:12:59:14,777.04,2.54,Buy the Seller,context_location,pan_right,,and a jeweller did the opposite;,assets/shot_208.jpg
+209,00:12:59:14,00:13:02:24,779.58,3.38,Buy the Seller,movement_or_document,push_in,,"it explained everything except the watch. In London,",assets/shot_209.jpg
+210,00:13:02:24,00:13:06:19,782.96,3.8,Buy the Seller,hero_watch_closeup,push_in,,a $498 clone survived a service counter because nobody,assets/shot_210.jpg
+211,00:13:06:19,00:13:10:14,786.76,3.8,Buy the Seller,archive_photo,pull_back,,"was asked the authentication question. Three scenes, one rule.",assets/shot_211.jpg
+212,00:13:10:14,00:13:14:20,790.56,4.23,Buy the Seller,detail_crop,push_in,,A fake Rolex does not need to fool a laboratory.,assets/shot_212.jpg
+213,00:13:14:20,00:13:18:15,794.79,3.8,Buy the Seller,context_location,pan_right,,It only needs to fool the moment: the car,assets/shot_213.jpg
+214,00:13:18:15,00:13:21:14,798.59,2.96,Buy the Seller,movement_or_document,push_in,,"park, the handshake, the photograph, the compliment.",assets/shot_214.jpg
+215,00:13:21:14,00:13:24:23,801.55,3.38,Buy the Seller,hero_watch_closeup,push_in,,"Which red flag would you have caught first,",assets/shot_215.jpg
+216,00:13:24:23,00:13:27:22,804.93,2.96,Buy the Seller,archive_photo,pull_back,,"the story, the sound, or the serial?",assets/shot_216.jpg
+217,00:13:27:22,00:13:31:07,807.89,3.38,Buy the Seller,detail_crop,push_in,,Tell me in one sentence in the comments.,assets/shot_217.jpg
+218,00:13:31:07,00:13:36:08,811.27,5.07,Buy the Seller,context_location,pan_right,,Subscribe for the next story behind the watch. Thank you for watching.,assets/shot_218.jpg

@@ -54,39 +54,39 @@ shot,start_tc,end_tc,start_s,duration_s,segment,shot_type,motion,on_screen_text,
 053,00:03:21:24,00:03:26:15,201.97,4.65,The Waiting List,data_card,static,,"In 2021, Yahoo Finance reported that some dealers asked clients to",assets/shot_053.jpg
 054,00:03:26:15,00:03:29:04,206.62,2.54,The Waiting List,movement_or_document,push_in,,buy a less popular watch first.,assets/shot_054.jpg
 055,00:03:29:04,00:03:32:24,209.15,3.8,The Waiting List,hero_watch_closeup,push_in,,Rolex answered that the scarcity of its products is,assets/shot_055.jpg
-056,00:03:32:24,00:03:37:15,212.96,4.65,The Waiting List,archive_photo,pull_back,,quality. Nothing makes a watch more desirable than being told no.,assets/shot_056.jpg
-057,00:03:37:15,00:03:41:21,217.61,4.23,The Waiting List,detail_crop,push_in,,quality. Nothing makes a watch more desirable than being told,assets/shot_057.jpg
-058,00:03:41:21,00:03:45:16,221.83,3.8,The Rented Watch,context_location,pan_right,THE RENTED WATCH,"The rented watch. Your watch sits in a drawer,",assets/shot_058.jpg
-059,00:03:45:16,00:03:50:07,225.63,4.65,The Rented Watch,movement_or_document,push_in,,so why not lend it out and earn money every month?,assets/shot_059.jpg
-060,00:03:50:07,00:03:54:23,230.28,4.65,The Rented Watch,hero_watch_closeup,push_in,,"That was the offer from Tokmatch in Japan, launched in 2021.",assets/shot_060.jpg
-061,00:03:54:23,00:03:57:22,234.93,2.96,The Rented Watch,archive_photo,pull_back,,"For three years, the payments really came.",assets/shot_061.jpg
-062,00:03:57:22,00:04:02:13,237.89,4.65,The Rented Watch,detail_crop,push_in,,"In January 2024, they stopped. The company announced it was closing,",assets/shot_062.jpg
-063,00:04:02:13,00:04:06:08,242.54,3.8,The Rented Watch,data_card,static,,and according to Japanese media around 650 owners had,assets/shot_063.jpg
-064,00:04:06:08,00:04:11:21,246.34,5.49,The Rented Watch,context_location,pan_right,,"handed over roughly 1,700 watches. Most had already been sold to second-hand dealers,",assets/shot_064.jpg
-065,00:04:11:21,00:04:15:05,251.83,3.38,The Rented Watch,movement_or_document,push_in,,and most owners believed their watches were safe.,assets/shot_065.jpg
-066,00:04:15:05,00:04:19:21,255.21,4.65,The Rented Watch,hero_watch_closeup,push_in,,The monthly payments were never the profit. They were the bait.,assets/shot_066.jpg
-067,00:04:19:21,00:04:24:13,259.86,4.65,The Rented Watch,archive_photo,pull_back,,"If a stranger earns rent from your watch, ask one question.",assets/shot_067.jpg
-068,00:04:24:13,00:04:27:12,264.51,2.96,The Rented Watch,detail_crop,push_in,,Who holds the watch while they pay?,assets/shot_068.jpg
-069,00:04:27:12,00:04:31:17,267.46,4.23,The Fake Sale,context_location,pan_right,THE FAKE SALE,"The fake sale. The tag says 200 dollars, crossed out.",assets/shot_069.jpg
-070,00:04:31:17,00:04:36:08,271.69,4.65,The Fake Sale,data_card,static,,"Today, only 80. But did anyone ever pay 200? In 2017,",assets/shot_070.jpg
-071,00:04:36:08,00:04:40:04,276.34,3.8,The Fake Sale,movement_or_document,push_in,,a class action accused Fossil of inventing original prices,assets/shot_071.jpg
-072,00:04:40:04,00:04:44:20,280.14,4.65,The Fake Sale,data_card,static,,"in its outlet stores. Fossil settled in 2019 without admitting wrongdoing,",assets/shot_072.jpg
-073,00:04:44:20,00:04:48:15,284.79,3.8,The Fake Sale,hero_watch_closeup,push_in,,and customers were offered a voucher worth 11 dollars.,assets/shot_073.jpg
-074,00:04:48:15,00:04:51:14,288.59,2.96,The Fake Sale,data_card,static,,Similar lawsuits were reported again in 2025.,assets/shot_074.jpg
-075,00:04:51:14,00:04:55:19,291.55,4.23,The Fake Sale,archive_photo,pull_back,,The crossed-out number works because your brain grabs it first.,assets/shot_075.jpg
-076,00:04:55:19,00:04:59:04,295.77,3.38,The Fake Sale,detail_crop,push_in,,"You stop asking what the watch is worth,",assets/shot_076.jpg
-077,00:04:59:04,00:05:01:17,299.15,2.54,The Fake Sale,context_location,pan_right,,and start counting what you saved.,assets/shot_077.jpg
-078,00:05:01:17,00:05:06:08,301.69,4.65,The Fake Sale,movement_or_document,push_in,,A discount is only real if the first price was real.,assets/shot_078.jpg
-079,00:05:06:08,00:05:10:04,306.34,3.8,The Fake Sale,hero_watch_closeup,push_in,,"If it was printed yesterday, it proves nothing today.",assets/shot_079.jpg
-080,00:05:10:04,00:05:12:17,310.14,2.54,The Secret Signature,archive_photo,pull_back,THE SECRET SIGNATURE,"The secret signature. In the 1790s,",assets/shot_080.jpg
-081,00:05:12:17,00:05:16:12,312.68,3.8,The Secret Signature,detail_crop,push_in,,Abraham-Louis Breguet was the most copied watchmaker in Paris.,assets/shot_081.jpg
-082,00:05:16:12,00:05:20:18,316.48,4.23,The Secret Signature,context_location,pan_right,,Other workshops sold fakes with his name on the dial.,assets/shot_082.jpg
-083,00:05:20:18,00:05:25:09,320.7,4.65,The Secret Signature,data_card,static,,"So in 1795, he invented an answer. With a special machine,",assets/shot_083.jpg
-084,00:05:25:09,00:05:28:18,325.35,3.38,The Secret Signature,movement_or_document,push_in,,"he scratched a tiny signature into the dial,",assets/shot_084.jpg
-085,00:05:28:18,00:05:32:13,328.73,3.8,The Secret Signature,hero_watch_closeup,push_in,,visible only when the light fell from the side.,assets/shot_085.jpg
-086,00:05:32:13,00:05:36:08,332.54,3.8,The Secret Signature,archive_photo,pull_back,,Breguet still places a secret signature on most dials,assets/shot_086.jpg
-087,00:05:36:08,00:05:38:22,336.34,2.54,The Secret Signature,data_card,static,,"today, more than 200 years later.",assets/shot_087.jpg
-088,00:05:38:22,00:05:43:13,338.87,4.65,The Secret Signature,detail_crop,push_in,,The truth about a watch is rarely in the big letters.,assets/shot_088.jpg
-089,00:05:43:13,00:05:48:04,343.52,4.65,The Secret Signature,context_location,pan_right,,It hides in the small detail. Which scam fooled you longest?,assets/shot_089.jpg
-090,00:05:48:04,00:05:52:10,348.17,4.23,The Secret Signature,movement_or_document,push_in,,"Tell me in the comments. Subscribe for the next story,",assets/shot_090.jpg
-091,00:05:52:10,00:05:54:13,352.39,2.11,The Secret Signature,hero_watch_closeup,push_in,,and thank you for watching.,assets/shot_091.jpg
+056,00:03:32:24,00:03:38:01,212.96,5.07,The Waiting List,archive_photo,pull_back,,"not a strategy, and that it cannot make more watches without lowering",assets/shot_056.jpg
+057,00:03:38:01,00:03:42:17,218.03,4.65,The Waiting List,detail_crop,push_in,,quality. Nothing makes a watch more desirable than being told no.,assets/shot_057.jpg
+058,00:03:42:17,00:03:46:12,222.68,3.8,The Rented Watch,context_location,pan_right,THE RENTED WATCH,"The rented watch. Your watch sits in a drawer,",assets/shot_058.jpg
+059,00:03:46:12,00:03:51:03,226.48,4.65,The Rented Watch,movement_or_document,push_in,,so why not lend it out and earn money every month?,assets/shot_059.jpg
+060,00:03:51:03,00:03:55:19,231.13,4.65,The Rented Watch,hero_watch_closeup,push_in,,"That was the offer from Tokmatch in Japan, launched in 2021.",assets/shot_060.jpg
+061,00:03:55:19,00:03:58:18,235.77,2.96,The Rented Watch,archive_photo,pull_back,,"For three years, the payments really came.",assets/shot_061.jpg
+062,00:03:58:18,00:04:03:10,238.73,4.65,The Rented Watch,detail_crop,push_in,,"In January 2024, they stopped. The company announced it was closing,",assets/shot_062.jpg
+063,00:04:03:10,00:04:07:05,243.38,3.8,The Rented Watch,data_card,static,,and according to Japanese media around 650 owners had,assets/shot_063.jpg
+064,00:04:07:05,00:04:12:17,247.18,5.49,The Rented Watch,context_location,pan_right,,"handed over roughly 1,700 watches. Most had already been sold to second-hand dealers,",assets/shot_064.jpg
+065,00:04:12:17,00:04:16:01,252.68,3.38,The Rented Watch,movement_or_document,push_in,,and most owners believed their watches were safe.,assets/shot_065.jpg
+066,00:04:16:01,00:04:20:18,256.06,4.65,The Rented Watch,hero_watch_closeup,push_in,,The monthly payments were never the profit. They were the bait.,assets/shot_066.jpg
+067,00:04:20:18,00:04:25:09,260.7,4.65,The Rented Watch,archive_photo,pull_back,,"If a stranger earns rent from your watch, ask one question.",assets/shot_067.jpg
+068,00:04:25:09,00:04:28:08,265.35,2.96,The Rented Watch,detail_crop,push_in,,Who holds the watch while they pay?,assets/shot_068.jpg
+069,00:04:28:08,00:04:32:13,268.31,4.23,The Fake Sale,context_location,pan_right,THE FAKE SALE,"The fake sale. The tag says 200 dollars, crossed out.",assets/shot_069.jpg
+070,00:04:32:13,00:04:37:05,272.54,4.65,The Fake Sale,data_card,static,,"Today, only 80. But did anyone ever pay 200? In 2017,",assets/shot_070.jpg
+071,00:04:37:05,00:04:41:00,277.18,3.8,The Fake Sale,movement_or_document,push_in,,a class action accused Fossil of inventing original prices,assets/shot_071.jpg
+072,00:04:41:00,00:04:45:16,280.99,4.65,The Fake Sale,data_card,static,,"in its outlet stores. Fossil settled in 2019 without admitting wrongdoing,",assets/shot_072.jpg
+073,00:04:45:16,00:04:49:11,285.63,3.8,The Fake Sale,hero_watch_closeup,push_in,,and customers were offered a voucher worth 11 dollars.,assets/shot_073.jpg
+074,00:04:49:11,00:04:52:10,289.44,2.96,The Fake Sale,data_card,static,,Similar lawsuits were reported again in 2025.,assets/shot_074.jpg
+075,00:04:52:10,00:04:56:15,292.39,4.23,The Fake Sale,archive_photo,pull_back,,The crossed-out number works because your brain grabs it first.,assets/shot_075.jpg
+076,00:04:56:15,00:05:00:00,296.62,3.38,The Fake Sale,detail_crop,push_in,,"You stop asking what the watch is worth,",assets/shot_076.jpg
+077,00:05:00:00,00:05:02:13,300.0,2.54,The Fake Sale,context_location,pan_right,,and start counting what you saved.,assets/shot_077.jpg
+078,00:05:02:13,00:05:07:05,302.54,4.65,The Fake Sale,movement_or_document,push_in,,A discount is only real if the first price was real.,assets/shot_078.jpg
+079,00:05:07:05,00:05:11:00,307.18,3.8,The Fake Sale,hero_watch_closeup,push_in,,"If it was printed yesterday, it proves nothing today.",assets/shot_079.jpg
+080,00:05:11:00,00:05:13:13,310.99,2.54,The Secret Signature,archive_photo,pull_back,THE SECRET SIGNATURE,"The secret signature. In the 1790s,",assets/shot_080.jpg
+081,00:05:13:13,00:05:17:08,313.52,3.8,The Secret Signature,detail_crop,push_in,,Abraham-Louis Breguet was the most copied watchmaker in Paris.,assets/shot_081.jpg
+082,00:05:17:08,00:05:21:14,317.32,4.23,The Secret Signature,context_location,pan_right,,Other workshops sold fakes with his name on the dial.,assets/shot_082.jpg
+083,00:05:21:14,00:05:26:05,321.55,4.65,The Secret Signature,data_card,static,,"So in 1795, he invented an answer. With a special machine,",assets/shot_083.jpg
+084,00:05:26:05,00:05:29:14,326.2,3.38,The Secret Signature,movement_or_document,push_in,,"he scratched a tiny signature into the dial,",assets/shot_084.jpg
+085,00:05:29:14,00:05:33:10,329.58,3.8,The Secret Signature,hero_watch_closeup,push_in,,visible only when the light fell from the side.,assets/shot_085.jpg
+086,00:05:33:10,00:05:37:05,333.38,3.8,The Secret Signature,archive_photo,pull_back,,Breguet still places a secret signature on most dials,assets/shot_086.jpg
+087,00:05:37:05,00:05:39:18,337.18,2.54,The Secret Signature,data_card,static,,"today, more than 200 years later.",assets/shot_087.jpg
+088,00:05:39:18,00:05:44:09,339.72,4.65,The Secret Signature,detail_crop,push_in,,The truth about a watch is rarely in the big letters.,assets/shot_088.jpg
+089,00:05:44:09,00:05:49:00,344.37,4.65,The Secret Signature,context_location,pan_right,,It hides in the small detail. Which scam fooled you longest?,assets/shot_089.jpg
+090,00:05:49:00,00:05:53:06,349.01,4.23,The Secret Signature,movement_or_document,push_in,,"Tell me in the comments. Subscribe for the next story,",assets/shot_090.jpg
+091,00:05:53:06,00:05:55:09,353.24,2.11,The Secret Signature,hero_watch_closeup,push_in,,and thank you for watching.,assets/shot_091.jpg

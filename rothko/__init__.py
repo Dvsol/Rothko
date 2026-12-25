@@ -8,7 +8,7 @@ Replicates the editing/script system reverse-engineered from:
 Stdlib only. See docs/01_EXACT_PRINCIPLES.md for the evidence base.
 """
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 CHANNEL = "ARVETTE"
 WORDS_PER_MINUTE = 142  # calm male US documentary pace (measured target)
 FPS = 25

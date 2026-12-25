@@ -1,0 +1,34 @@
+{
+  "name": "arvette-video-tool",
+  "version": "1.1.0",
+  "description": "Faceless watch-documentary production pipeline for the ARVETTE channel. Turns an episode JSON (title + segments of narration) into a complete edit package: timed shotlist, SRT captions, YouTube chapters, ffmpeg render script, thumbnail SVG and QC report. Implements principles P01-P18 from docs/01_EXACT_PRINCIPLES.md.",
+  "repo": "Dvsol/Rothko",
+  "branch": "arena/3801b108-rothko",
+  "entrypoints": {
+    "cli_module": "python3 -m rothko <timing|check|build> <episode.json> [--out DIR] [--wpm N] [--thumbnail 'A\\nB\\nC']",
+    "cli_top_level": "python3 arvette.py <timing|check|build> ...",
+    "http_server": "python3 -m rothko.server --host 0.0.0.0 --port 8000",
+    "dashboard": "index.html (served at / on the HTTP server)"
+  },
+  "dependencies": "Python 3.10+ standard library only. ffmpeg is required only to execute the generated render.sh, not to build packages.",
+  "input_schema": {
+    "file": "episodes/*.json or examples/*.json (see templates/)",
+    "required": {"title": "string", "segments": [{"id": "string", "title": "1-4 words", "narration": "spoken script, ~100-130 words per listicle segment", "source": "verification note + URL (required by linter)", "visual": "hero visual idea", "on_screen_text": "optional, usually empty"}]},
+    "format": "listicle (16 segments x 42-56s, ~13 min) or essay (6 acts x 150-240s, ~24 min)",
+    "voice_profile": "calm male US English, 142 words per minute (config/arvette_channel.json)"
+  },
+  "outputs": ["shotlist.csv", "captions.srt", "chapters.txt", "render.sh", "thumbnail.svg", "timing.json", "qc_report.md"],
+  "http_api": {
+    "GET /health": "liveness + version",
+    "GET /api/tool": "this manifest",
+    "GET /api/templates": "template episode JSONs (listicle_16, essay_6acts)",
+    "POST /api/build": "body {episode:{...}, wpm?, thumbnail?} -> builds out/api/<slug>/ and returns QC summary + chapters as JSON; 422 if script lint has ERRORs, 400 on bad input"
+  },
+  "hard_rules_for_agents": [
+    "Read AGENTS.md before producing an episode.",
+    "Never present an invented price, date or incident as verified fact; put verification status in each segment's source field.",
+    "Keep narration inside the timing windows (listicle 42-56s/segment at 142 wpm) or fix the words, not the voice speed.",
+    "Log a licence/credit for every asset you place in assets/; disclose AI-made or AI-enhanced visuals in the description boilerplate.",
+    "Run: python3 arvette.py check <episode.json> and require 0 ERRORs before building."
+  ]
+}

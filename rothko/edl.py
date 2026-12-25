@@ -117,9 +117,18 @@ def build_shots(episode, wpm: int = 142, shot_target_s: float = 4.0) -> list[dic
                     buf = []
         if buf:
             chunk_texts.append(" ".join(buf))
-        # Never end a segment on a sub-2s fragment shot: fold it back.
+        # Never end a segment on a sub-2s fragment shot: fold it back
+        # into the previous chunk — unless that would create a >6.5s
+        # hold, in which case a short closing punch shot is better.
+        # (Pop into a variable first: `x[-2] = x[-2] + x.pop()` stores
+        # into the wrong slot after the pop — a real bug, now tested.)
         while len(chunk_texts) > 1 and estimate_seconds(chunk_texts[-1], wpm) < 1.8:
-            chunk_texts[-2] = chunk_texts[-2] + " " + chunk_texts.pop()
+            merged_s = (estimate_seconds(chunk_texts[-2], wpm)
+                        + estimate_seconds(chunk_texts[-1], wpm))
+            if merged_s > 6.5:
+                break
+            tail = chunk_texts.pop()
+            chunk_texts[-1] = chunk_texts[-1] + " " + tail
 
         for ci, text in enumerate(chunk_texts):
             dur = estimate_seconds(text, wpm)

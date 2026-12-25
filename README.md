@@ -19,6 +19,22 @@ python3 -m rothko build  examples/arvette_pilot.json --out out/arvette_pilot \
 
 No dependencies (Python 3.10+ stdlib). Optional render needs `ffmpeg`.
 
+## Where the video tool is (for another agent)
+
+The tool lives **in this repo** — there is no external service:
+
+- CLI: `arvette.py` at the root, or `python3 -m rothko <timing|check|build> …`
+- HTTP: `python3 -m rothko.server --host 0.0.0.0 --port 8000` → dashboard at `/`,
+  `GET /health`, `GET /api/tool`, `GET /api/templates`,
+  `POST /api/build` (episode JSON in, QC summary + chapters out)
+- Contracts: **`AGENTS.md`** (read-me-first for agents) and **`tool.json`** (machine manifest)
+- First episode: `episodes/001-7000-fake-rolex.json` → package in `out/001-7000-fake-rolex/`
+
+An agent with shell access clones branch `arena/3801b108-rothko` and runs
+`python3 arvette.py build …`. An agent without shell only needs the HTTP
+server above. Full loop (research → script → voice → assets → render → QC)
+is in `AGENTS.md` + `docs/05_PRODUCTION_WORKFLOW.md`.
+
 ## What you get per episode
 
 | File (from `build`) | What it is |
@@ -43,10 +59,13 @@ docs/06_CHECKLIST.md          Per-episode sign-off checklist
 templates/listicle_16.json    16-segment / 13-min template
 templates/essay_6acts.json    6-act / 24-min template
 examples/arvette_pilot.json   8-segment demo episode, in voice, all segments in the 42-56s window
-rothko/                       timing, script linter, EDL, captions, ffmpeg, thumbnail, CLI
-tests/test_rothko.py          11 tests (timing window, lint, shot rotation, build artifacts)
+rothko/                       timing, script linter, EDL, captions, ffmpeg, thumbnail, CLI, server.py
+arvette.py / AGENTS.md / tool.json   Top-level entry point + agent contract + manifest
+episodes/001-7000-fake-rolex.json    Episode 001: The $7,000 Fake Rolex That Fooled Collectors (13.6 min, 16 segments, QC clean)
+tests/test_rothko.py          14 tests (timing window, lint, shot rotation + reconstruction, build artifacts, HTTP payload build)
 index.html / styles.css       ARVETTE style dashboard + timing calculator
 out/arvette_pilot/            Pre-built pilot package (shotlist, SRT, chapters, render, thumbnail, QC)
+out/001-7000-fake-rolex/      Pre-built Episode 001 package (218 shots, 0 lint errors/warnings)
 ```
 
 ## The style in one paragraph

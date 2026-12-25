@@ -1,0 +1,136 @@
+{
+  "format": "listicle",
+  "wpm": 142,
+  "total_seconds": 816.3,
+  "total_words": 1932,
+  "segments": [
+    {
+      "id": "01",
+      "title": "The $7,000 Fake",
+      "words": 106,
+      "seconds": 44.8,
+      "start": 0.0,
+      "in_range": true
+    },
+    {
+      "id": "02",
+      "title": "The Missouri Swap",
+      "words": 120,
+      "seconds": 50.7,
+      "start": 44.8,
+      "in_range": true
+    },
+    {
+      "id": "03",
+      "title": "The Fake Guard",
+      "words": 116,
+      "seconds": 49.0,
+      "start": 95.5,
+      "in_range": true
+    },
+    {
+      "id": "04",
+      "title": "The Florida Seller",
+      "words": 114,
+      "seconds": 48.2,
+      "start": 144.5,
+      "in_range": true
+    },
+    {
+      "id": "05",
+      "title": "It Rattled",
+      "words": 123,
+      "seconds": 52.0,
+      "start": 192.7,
+      "in_range": true
+    },
+    {
+      "id": "06",
+      "title": "Evan White",
+      "words": 128,
+      "seconds": 54.1,
+      "start": 244.6,
+      "in_range": true
+    },
+    {
+      "id": "07",
+      "title": "The $500 Clone",
+      "words": 119,
+      "seconds": 50.3,
+      "start": 298.7,
+      "in_range": true
+    },
+    {
+      "id": "08",
+      "title": "The Boutique Test",
+      "words": 124,
+      "seconds": 52.4,
+      "start": 349.0,
+      "in_range": true
+    },
+    {
+      "id": "09",
+      "title": "Under the Loupe",
+      "words": 119,
+      "seconds": 50.3,
+      "start": 401.4,
+      "in_range": true
+    },
+    {
+      "id": "10",
+      "title": "The Wrong Movement",
+      "words": 118,
+      "seconds": 49.9,
+      "start": 451.7,
+      "in_range": true
+    },
+    {
+      "id": "11",
+      "title": "One in Ten",
+      "words": 121,
+      "seconds": 51.1,
+      "start": 501.5,
+      "in_range": true
+    },
+    {
+      "id": "12",
+      "title": "The Frankenwatch",
+      "words": 129,
+      "seconds": 54.5,
+      "start": 552.7,
+      "in_range": true
+    },
+    {
+      "id": "13",
+      "title": "The Wrong Serial",
+      "words": 127,
+      "seconds": 53.7,
+      "start": 607.2,
+      "in_range": true
+    },
+    {
+      "id": "14",
+      "title": "Small Date, Big Lie",
+      "words": 122,
+      "seconds": 51.5,
+      "start": 660.8,
+      "in_range": true
+    },
+    {
+      "id": "15",
+      "title": "Never Let It Go",
+      "words": 131,
+      "seconds": 55.4,
+      "start": 712.4,
+      "in_range": true
+    },
+    {
+      "id": "16",
+      "title": "Buy the Seller",
+      "words": 115,
+      "seconds": 48.6,
+      "start": 767.7,
+      "in_range": true
+    }
+  ]
+}

@@ -62,6 +62,16 @@ class EdlTests(unittest.TestCase):
             self.assertNotEqual(prev["shot_type"], cur["shot_type"],
                                 (prev["shot"], cur["shot"]))
 
+    def test_shots_reconstruct_every_segment(self):
+        # Regression: the tail-merge once duplicated the penultimate
+        # chunk and dropped a sentence. Joined shot narration must
+        # reproduce each segment's script word-for-word, in order.
+        ep = pilot()
+        shots = build_shots(ep)
+        for seg in ep.segments:
+            joined = " ".join(s["narration"] for s in shots if s["segment"] == seg.title)
+            self.assertEqual(" ".join(joined.split()), " ".join(seg.narration.split()))
+
     def test_first_shot_of_segment_carries_title(self):
         shots = build_shots(pilot())
         firsts = [s for s in shots if s["on_screen_text"]]
@@ -98,6 +108,25 @@ class BuildIntegrationTests(unittest.TestCase):
             render = (Path(tmp) / "render.sh").read_text()
             self.assertIn("loudnorm=I=-16", render)
             self.assertIn("zoompan", render)
+
+
+class ServerTests(unittest.TestCase):
+    def test_slugify_and_manifest(self):
+        from rothko.server import load_manifest, slugify
+        self.assertEqual(slugify("The $7,000 Fake Rolex!"), "the-7-000-fake-rolex")
+        manifest = load_manifest()
+        self.assertEqual(manifest["name"], "arvette-video-tool")
+        self.assertIn("/api/build", str(manifest["http_api"]))
+
+    def test_build_from_payload_for_other_agents(self):
+        from rothko.server import build_from_payload
+        data = json.loads(PILOT.read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            result = build_from_payload({"episode": data}, base_out=Path(tmp))
+            self.assertTrue(result["ok"])
+            self.assertEqual(result["total_words"], 841)
+            self.assertTrue(result["chapters"][0].startswith("0:00"))
+            self.assertTrue((Path(tmp) / result["slug"] / "shotlist.csv").exists())
 
 
 if __name__ == "__main__":
